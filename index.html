@@ -124,6 +124,14 @@ table{border-collapse:collapse;width:100%}
 .race dl{margin:8px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;font-size:15px}.race dt{color:var(--ink2)}.race dd{margin:0;font-weight:600}
 .race p{grid-column:1/-1;margin:10px 0 0;font-size:15px;line-height:1.5}
 .nosprint{background:var(--panel);border-radius:12px;padding:12px 16px;font-size:15px;margin-bottom:20px}
+.tl{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.tl li{background:var(--panel);border-radius:12px;padding:14px 18px;display:flex;flex-direction:column;gap:4px}
+.tl li.off{background:transparent;border:2px solid var(--line)}
+.tl .when{font-size:13px;color:var(--ink2);font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.tl h3{margin:0;font-size:19px;line-height:1.2}
+.tl p{margin:0}
+.tl .lg{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);font-size:15px;color:var(--ink2)}
+.tl .lg b{color:var(--ink)}
 .watch{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
 .watch .call{display:flex;flex-direction:column}.watch .who{margin-top:auto;padding-top:12px;display:flex;flex-wrap:wrap;gap:6px}
 .watch .who span{font-size:13px;background:#ffffff1a;color:#f1f1f4;border-radius:999px;padding:3px 10px}
@@ -193,7 +201,7 @@ section+section{border-top:1px solid var(--line)}
     </div>
     <div class="call">
      <h3><svg width="16" height="16"><use href="#flag"/></svg>Since the last update in June</h3>
-     <p>14 race weekends have gone by since the standings after Barcelona. <strong>Alyssa</strong> passed Margaret for 2nd, <strong>Cecelia</strong> moved up to 4th, and <strong>Jane</strong> climbed from 7th to 5th. <strong>David</strong> went the other way, from 8th to last, with just 57 points in that time.</p>
+     <p>14 race weekends have gone by since the standings after Barcelona. <strong>Alyssa</strong> passed Margaret for 2nd, <strong>Cecelia</strong> moved up to 4th, and <strong>Jane</strong> climbed from 7th to 5th. <strong>David</strong> went the other way, from 8th to last, with just 57 points in that time. <a href="#since" style="color:inherit">See every weekend</a></p>
     </div>
     <div class="call">
      <h3><svg width="16" height="16"><use href="#flag"/></svg>Title maths</h3>
@@ -206,7 +214,7 @@ section+section{border-top:1px solid var(--line)}
 </header>
 
 <nav class="scroll" aria-label="Sections">
- <a href="#basics">F1 guide</a><a href="#watch">What to watch</a><a href="#standouts">Standouts</a><a href="#positions">Positions</a><a href="#battles">Battles</a><a href="#rounds">Every round</a><a href="#spread">Consistency</a><a href="#drivers">Drivers</a><a href="#teams">Teams</a>
+ <a href="#basics">F1 guide</a><a href="#since">Since June</a><a href="#watch">What to watch</a><a href="#standouts">Standouts</a><a href="#positions">Positions</a><a href="#battles">Battles</a><a href="#rounds">Every round</a><a href="#spread">Consistency</a><a href="#drivers">Drivers</a><a href="#teams">Teams</a>
 </nav>
 
 <section class="band" id="basics" style="padding-bottom:0"><div class="wrap">
@@ -219,6 +227,28 @@ section+section{border-top:1px solid var(--line)}
   <div class="bx wide"><h3>Words you'll see</h3><dl><div><dt>Grid penalty</dt><dd>Starting further back than you qualified, as a punishment.</dd></div><div><dt>Safety Car</dt><dd>A road car sent out after a crash; everyone must slow down and queue behind it.</dd></div><div><dt>One-two</dt><dd>One team finishing first and second.</dd></div><div><dt>The real championship</dt><dd>F1's actual season standings, using real race points, not our fantasy points.</dd></div></dl></div>
  </div>
  </details>
+</div></section>
+
+<section class="band" id="since"><div class="wrap">
+ <h2>What you missed since June</h2>
+ <p class="lede">The last update was on 15 June, after Barcelona. Since then there have been 14 race weekends. Antonelli became F1's youngest-ever champion, and Verstappen won four of the last six races. Here is each weekend and what it meant for our league.</p>
+ <ol class="tl">
+  <li><div class="when">Sun 28 Jun · Austria</div><h3>Russell wins, Cadillac breaks down</h3><p>Russell won from pole<button class="q" type="button" data-t="pole" aria-label="What is pole position?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>, just holding off Verstappen. Both Cadillacs retired in the first laps with brake problems.</p><p class="lg"><b>Margaret</b> topped the week with 42. Pérez cost <b>Alyssa</b> 17.</p></li>
+  <li><div class="when">Sun 5 Jul · Britain</div><h3>Leclerc ends a long wait</h3><p>Leclerc won for the first time since 2024. Antonelli started on pole but dropped out of the points with a car problem, and Verstappen crashed late on.</p><p class="lg"><b>Cecelia</b> scored 70, her best weekend of the season.</p></li>
+  <li><div class="when">Sun 19 Jul · Belgium</div><h3>Antonelli back on top</h3><p>Antonelli won again. His team-mate Russell was out on the first lap after touching wheels with Hamilton.</p><p class="lg"><b>Margaret</b> scored −5, her worst weekend of the year.</p></li>
+  <li><div class="when">Sun 26 Jul · Hungary</div><h3>McLaren finally win</h3><p>Norris won his and McLaren's first race of 2026. His team-mate Piastri retired.</p><p class="lg">Norris earned 37 for <b>Jay</b>; <b>Nora</b> had the week's worst score, −8.</p></li>
+  <li class="off"><div class="when">Summer break · Off track</div><h3>Hadjar breaks his wrist</h3><p>Hadjar fractured his wrist boxing in training and missed three races. Lawson moved up to Red Bull to replace him, so <b>Jane</b> still had one driver scoring.</p><p class="lg">Hadjar scored 0 for <b>Jane</b> in the Netherlands, Italy and Madrid.</p></li>
+  <li><div class="when">Sun 23 Aug · Netherlands</div><h3>The last Dutch Grand Prix</h3><p>Zandvoort said goodbye to F1. Norris won again, Russell won Saturday's sprint<button class="q" type="button" data-t="sprint" aria-label="What is a sprint?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>, and home hero Verstappen crashed out on the first lap.</p><p class="lg"><b>Alyssa</b> scored −5, her worst weekend of the year.</p></li>
+  <li><div class="when">Sun 6 Sep · Italy</div><h3>From 19th to first at home</h3><p>Antonelli won from 19th on the grid, the first Italian to win at Monza since 1966. Gasly started from pole for the first time; Leclerc crashed out early on.</p><p class="lg"><b>Timo</b> scored 97, the best weekend by anyone since June.</p></li>
+  <li><div class="when">Sun 13 Sep · Madrid</div><h3>A new track, and a brake disaster</h3><p>F1's first race at the new Madring. Antonelli won after a Virtual Safety Car<button class="q" type="button" data-t="vsc" aria-label="What is a Virtual Safety Car?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button> came at a bad moment for leader Norris. Hamilton and Stroll both retired with brake problems.</p><p class="lg"><b>Mary Beth</b> scored −35, the worst weekend by anyone since June.</p></li>
+  <li><div class="when">Sat 26 Sep · Azerbaijan</div><h3>Won by a fifth of a second</h3><p>Russell beat Verstappen by 0.196 seconds in a race with six retirements, including Norris. Hadjar came back from injury and finished third. Afterwards, Ocon announced he would leave Haas at the end of the year.</p><p class="lg"><b>Margaret</b> led the week with 57.</p></li>
+  <li><div class="when">Sun 4 Oct · “Bahrain” in Malaysia</div><h3>Verstappen's first win of the year</h3><p>The Bahrain race moved to Malaysia because of the conflict in the Middle East. Rain delayed the start by more than 90 minutes, Verstappen won, and Russell retired from third with an engine problem.</p><p class="lg"><b>Alyssa</b> scored 66; <b>Charlie</b>'s 45 was his best weekend all season.</p></li>
+  <li><div class="when">Sun 11 Oct · Singapore</div><h3>Verstappen does the double</h3><p>Verstappen won the sprint and the race, his first ever win in Singapore. The two McLarens crashed into each other in the sprint.</p><p class="lg"><b>Nora</b> scored −22, her worst weekend of the year.</p></li>
+  <li><div class="when">Sun 25 Oct · United States</div><h3>Antonelli on the brink</h3><p>Antonelli won from pole and moved within touching distance of the title. Leclerc finished second.</p><p class="lg"><b>Cecelia</b> scored 70 again, matching her best.</p></li>
+  <li><div class="when">Sun 1 Nov · Mexico</div><h3>The youngest champion ever</h3><p>Verstappen won, but third place made Antonelli F1's youngest-ever champion. Haas benched Ocon in the middle of the weekend after an internal incident.</p><p class="lg"><b>Alyssa</b> scored 66; <b>Charlie</b> −33. From here Ocon scores 0 for <b>Margaret</b>.</p></li>
+  <li><div class="when">Sun 8 Nov · São Paulo</div><h3>Mercedes win the team title</h3><p>In changeable weather Norris won, Verstappen climbed from 21st to second, and Hadjar was third. Mercedes clinched the team championship. Câmara took over Ocon's seat from this race on.</p><p class="lg"><b>Alyssa</b> scored 71, matching her best weekend of the season.</p></li>
+  <li><div class="when">Sat 21 Nov · Las Vegas</div><h3>35 changes of lead</h3><p>Verstappen won a slipstreaming battle in which the lead changed hands 35 times; Norris and Piastri followed him home. Antonelli was fastest in qualifying<button class="q" type="button" data-t="qualifying" aria-label="What is qualifying?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button> but started sixth after an engine penalty<button class="q" type="button" data-t="engine" aria-label="What is an engine penalty?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button> and finished fourth. Russell hit the barrier late and fell to ninth.</p><p class="lg"><b>Nora</b> scored 79, the second-best weekend by anyone since June.</p></li>
+ </ol>
 </div></section>
 
 <section class="band" id="watch"><div class="wrap">
@@ -391,6 +421,7 @@ const GLOSS = {
   real: ['The real championship', "F1's actual season standings, using real race points (25 for a win). It's separate from our fantasy points, but drivers chasing a better final position tend to push harder."],
   places: ['Places gained', 'Drivers earn fantasy points for each place they make up between their starting position and where they finish, and lose points for places dropped.'],
   example: ['Info box', "Yep, that's how info boxes work. Tap the ? next to any unfamiliar word to see one."],
+  vsc: ['Virtual Safety Car', 'A slow-down period after an incident: every driver must lap at a set slower speed, with no overtaking. Drivers who happen to pit during one lose much less time than usual.'],
   median: ['Median', "The middle score: half of a team's weekends were better, half worse. It shows a typical weekend better than an average, which a few wild results can skew."]
 };
 const qpop = document.createElement('div');
