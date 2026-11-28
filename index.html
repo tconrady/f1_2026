@@ -26,7 +26,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#101016);--panel:light-dark(#f4f4f6,#191921);--ink:light-dark(#15151e,#f1f1f4);--ink2:light-dark(#5b5b69,#a3a3b2);
 --line:light-dark(#e2e2e8,#2a2a36);--mutel:light-dark(#cdcdd6,#3b3b4a);--red:#e10600;--carbon:light-dark(#15151e,#22222d);
---s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);
+--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05);--s5:light-dark(#ee7fac,#e24d8b);
 --pos:light-dark(#1b64be,#2f7fdd);--neg:light-dark(#d23b3c,#d0494a);--mid:light-dark(#efeff2,#2a2a34);
 --up:light-dark(#0a7d1f,#3ccf5a);--dn:light-dark(#c62828,#ff6b6b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -301,7 +301,7 @@ section+section{border-top:1px solid var(--line)}
 
 <section class="band" id="positions"><div class="wrap">
  <h2>Alyssa's climb is the story of the second half</h2>
- <div class="explain" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p>Each line shows where a team stood in the league after every race weekend (1 = top). Pick up to three teams with the buttons to highlight them; hover or tap the chart for details.</p></div>
+ <div class="explain" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p>Each line shows where a team stood in the league after every race weekend (1 = top). Pick up to five teams with the buttons to highlight them; hover or tap the chart for details.</p></div>
  <div class="split">
   <div>
    <div class="chips" id="chips"></div>
@@ -457,8 +457,8 @@ const hideTip = fig => { fig.querySelector('.tip').hidden = true; };
 const local = (e, el) => { const r = el.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
 
 /* ── position chart (bump) ── */
-const SLOT = ['var(--s1)', 'var(--s2)', 'var(--s3)'];
-const slots = ['Alyssa', 'Margaret', 'Cecelia'];
+const SLOT = ['var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)', 'var(--s5)'];
+const slots = ['Alyssa', 'Margaret', 'Cecelia', 'Charlie', 'David'];
 let queue = slots.slice();
 const colOf = n => { const i = slots.indexOf(n); return i < 0 ? null : SLOT[i]; };
 function toggle(n) {
