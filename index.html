@@ -4,15 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>F1 Fantasy 2026</title>
-<meta name="description" content="56 points cover 2nd to 4th with two races left. Alyssa leads Margaret by 43, and Cecelia is 13 behind Margaret.">
+<meta name="description" content="14 race weekends since the last update. Alyssa took 2nd, Jane climbed to 5th and David slid to last. Two races left.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tconrady.github.io/f1_2026/">
-<meta property="og:title" content="F1 Fantasy 2026: the fight for 2nd and 3rd">
-<meta property="og:description" content="Alyssa leads Margaret by 43, and Cecelia is 13 behind Margaret. Standings, every round, and what to watch in Qatar and Abu Dhabi.">
-<meta property="og:image" content="https://tconrady.github.io/f1_2026/preview.png?v=20261127b">
+<meta property="og:title" content="F1 Fantasy 2026: what changed since June">
+<meta property="og:description" content="14 race weekends since the last update: Alyssa took 2nd, Jane climbed to 5th and David slid to last. Two races left.">
+<meta property="og:image" content="https://tconrady.github.io/f1_2026/preview.png?v=20261127c">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The fight for 2nd and 3rd: Alyssa 712, Margaret 669 (43 behind), Cecelia 656 (13 behind).">
+<meta property="og:image:alt" content="League standings now, with places moved since June: Timo 1st, Alyssa 2nd (up 1), Margaret 3rd (down 1), Cecelia 4th (up 1), Jane 5th (up 2), Nora 6th (down 2), Mary Beth 7th (down 1), Jay 8th (up 1), Sarah 9th (up 1), Charlie 10th (up 1), David 11th (down 3).">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,7 +48,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--s1);outline-offset:
 .hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
 .tower{background:#15151e;color:#f1f1f4;border-radius:14px;padding:10px 8px 12px;box-shadow:0 18px 40px -24px #000a}
-.trow{display:grid;grid-template-columns:28px 5px minmax(0,1fr) 52px 58px 44px 40px;gap:10px;align-items:center;padding:7px 10px;border-radius:8px;color:inherit;text-decoration:none}
+.trow{display:grid;grid-template-columns:28px 5px minmax(0,1fr) 52px 58px 64px 44px;gap:10px;align-items:center;padding:7px 10px;border-radius:8px;color:inherit;text-decoration:none}
 .trow.head{font-size:13px;color:#9a9aab;padding-block:4px 8px}
 a.trow:hover,a.trow:focus-visible{background:#ffffff14}
 .trow .pos{font-weight:900;font-size:18px;text-align:center}.trow .stripe{height:30px;border-radius:2px}
@@ -56,6 +56,7 @@ a.trow:hover,a.trow:focus-visible{background:#ffffff14}
 .trow .pts{font-weight:900;font-size:19px}.trow .int,.trow .last{color:#c9c9d6}
 .up{color:#3ccf5a}.dn{color:#ff6b6b}.flat{color:#7d7d8c}
 .trow+.trow:not(.head){border-top:1px solid #ffffff10}
+.hero .call+.call{margin-top:12px}
 @media(max-width:480px){.lastx{display:none}.trow{grid-template-columns:24px 4px minmax(0,1fr) 44px 48px 34px;gap:7px}.trow .last{display:none}}
 @media(prefers-reduced-motion:no-preference){a.trow{animation:in .5s both;animation-delay:calc(var(--i)*45ms)}@keyframes in{from{opacity:0;transform:translateX(-14px)}}}
 .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}
@@ -179,16 +180,20 @@ section+section{border-top:1px solid var(--line)}
   <p class="lede">The title is all but settled. The real finale is the fight for the podium, where 13 points split Margaret and Cecelia, and the scrap to stay off the bottom.</p>
   <div class="hero">
    <div class="tower" role="table" aria-label="League standings">
-    <div class="trow head" role="row"><span>Pos</span><span></span><span>Team</span><span class="num">Pts</span><span class="num">Behind</span><span class="num last" id="lastHead"></span><span class="num">Last 5</span></div>
+    <div class="trow head" role="row"><span>Pos</span><span></span><span>Team</span><span class="num">Pts</span><span class="num">Behind</span><span class="num last">Since Jun</span><span class="num">Move</span></div>
     <div id="tower"></div>
-    <div class="explain dk" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p><b>Behind</b>: points behind the team one place above.<span class="lastx"> <b>LVS</b>: score in Las Vegas, the latest race weekend.</span> <b>Last 5</b>: places gained (▲) or lost (▼) in the league over the last five weekends. Tap a team to jump to its card.</p></div>
+    <div class="explain dk" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p><b>Behind</b>: points behind the team one place above.<span class="lastx"> <b>Since Jun</b>: points scored in the 14 race weekends since the last update in June.</span> <b>Move</b>: places gained (▲) or lost (▼) in the league since June. Tap a team to jump to its card.</p></div>
    </div>
    <div>
     <div class="kpis">
      <div class="kpi"><div class="v num" style="text-align:left">184</div><div class="l">Timo's lead over Alyssa</div></div>
      <div class="kpi"><div class="v num" style="text-align:left">13</div><div class="l">Margaret's margin over Cecelia for 3rd</div></div>
-     <div class="kpi"><div class="v num" style="text-align:left">79</div><div class="l">Top score in Las Vegas, by Nora</div></div>
+     <div class="kpi"><div class="v num" style="text-align:left">+2</div><div class="l">Places Jane has climbed since June, the most of any team</div></div>
      <div class="kpi"><div class="v num" style="text-align:left">2</div><div class="l">Rounds left: Qatar and Abu Dhabi</div></div>
+    </div>
+    <div class="call">
+     <h3><svg width="16" height="16"><use href="#flag"/></svg>Since the last update in June</h3>
+     <p>14 race weekends have gone by since the standings after Barcelona. <strong>Alyssa</strong> passed Margaret for 2nd, <strong>Cecelia</strong> moved up to 4th, and <strong>Jane</strong> climbed from 7th to 5th. <strong>David</strong> went the other way, from 8th to last, with just 57 points in that time.</p>
     </div>
     <div class="call">
      <h3><svg width="16" height="16"><use href="#flag"/></svg>Title maths</h3>
@@ -370,7 +375,6 @@ teams.forEach((t, i) => { t.rank = i + 1; t.slug = 'team-' + t.name.toLowerCase(
 const byName = Object.fromEntries(teams.map(t => [t.name, t]));
 
 $('#meta').innerHTML = `F1 Fantasy 2026 · <b>Updated ${esc(D.updated)}</b> · after ${N} of ${N + D.next.length} rounds · last: ${D.raceNames[N - 1]} · next: ${D.next.join(', ')}`;
-$('#lastHead').textContent = R[N - 1];
 
 /* ── glossary popovers ── */
 const GLOSS = {
@@ -443,11 +447,12 @@ for (const t of document.querySelectorAll('time[data-iso]')) {
 }
 
 /* ── timing tower ── */
+const JUNE = R.indexOf('BCN'); /* last update the league saw: 15 June, after Barcelona */
 $('#tower').innerHTML = teams.map((t, i) => {
   const gap = i === 0 ? 'Leader' : '+' + (teams[i - 1].total - t.total);
-  const mv = t.ranks[N - 6] - t.ranks[N - 1];
+  const mv = t.ranks[JUNE] - t.ranks[N - 1];
   const mvTxt = mv > 0 ? `<span class="up" aria-label="up ${mv}">▲${mv}</span>` : mv < 0 ? `<span class="dn" aria-label="down ${-mv}">▼${-mv}</span>` : '<span class="flat" aria-label="no change">–</span>';
-  return `<a class="trow" role="row" style="--i:${i}" href="#${t.slug}"><span class="pos">${t.rank}</span><span class="stripe" style="background:${esc(t.color)}"></span><span class="who"><b>${esc(t.name)}</b><small>${esc(t.drivers[0])} · ${esc(t.drivers[1])}</small></span><span class="num pts">${t.total}</span><span class="num int">${gap}</span><span class="num last">${fmt(t.scores[N - 1])}</span><span class="num">${mvTxt}</span></a>`;
+  return `<a class="trow" role="row" style="--i:${i}" href="#${t.slug}"><span class="pos">${t.rank}</span><span class="stripe" style="background:${esc(t.color)}"></span><span class="who"><b>${esc(t.name)}</b><small>${esc(t.drivers[0])} · ${esc(t.drivers[1])}</small></span><span class="num pts">${t.total}</span><span class="num int">${gap}</span><span class="num last">${t.scores.slice(JUNE + 1).reduce((a, b) => a + b, 0)}</span><span class="num">${mvTxt}</span></a>`;
 }).join('');
 
 /* ── shared tooltip ── */
