@@ -207,7 +207,7 @@ section+section{border-top:1px solid var(--line)}
 </header>
 
 <nav class="scroll" aria-label="Sections">
- <a href="#basics">F1 guide</a><a href="#since">Since June</a><a href="#watch">What to watch</a><a href="#standouts">Standouts</a><a href="#positions">Positions</a><a href="#battles">Battles</a><a href="#rounds">Every round</a><a href="#spread">Consistency</a><a href="#drivers">Drivers</a><a href="#teams">Teams</a>
+ <a href="#basics">F1 guide</a><a href="#since">Since June</a><a href="#watch">What to watch</a><a href="#standouts">Standouts</a><a href="#positions">Positions</a><a href="#rounds">Every round</a><a href="#spread">Consistency</a><a href="#drivers">Drivers</a><a href="#teams">Teams</a>
 </nav>
 
 <section class="band" id="basics" style="padding-bottom:0"><div class="wrap">
@@ -311,23 +311,6 @@ section+section{border-top:1px solid var(--line)}
    <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>From 7th to 2nd</h3><p>Alyssa was <strong>7th after Zandvoort</strong>. Eight rounds later she passed Margaret in São Paulo, with Verstappen scoring 174 over the last three rounds alone.</p></div>
    <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>Out front almost all year</h3><p>Timo has led the league after every race weekend since China, the second race. Alyssa was top only after the first one.</p></div>
    <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>The basement</h3><p>Charlie has spent <strong>10 rounds in last place</strong>, but David has owned 11th since Azerbaijan.</p></div>
-  </div>
- </div>
-</div></section>
-
-<section class="band" id="battles"><div class="wrap">
- <h2>The podium fight could flip in one weekend</h2>
- <p class="lede">Alyssa only passed Margaret in São Paulo, and Cecelia has cut her deficit from 92 points after Singapore to 13 now.</p>
- <div class="explain" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p>The flat line is Margaret. The other lines show how many points Alyssa and Cecelia were ahead of her (above the line) or behind her (below it) after each race weekend.</p></div>
- <div class="split">
-  <div>
-   <div class="legend" id="gapLegend"></div>
-   <div class="fig" id="gapFig" style="min-height:340px"><svg id="gap" role="img" aria-label="Alyssa and Cecelia's points gap to Margaret by round"></svg><div class="tip" hidden></div></div>
-  </div>
-  <div class="calls">
-   <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>3rd place: 13 points</h3><p>Over the last five weekends Cecelia has averaged <strong>35.2</strong> a weekend to Margaret's <strong>22.4</strong>. That difference is almost exactly the gap. Margaret's second driver, Ocon, lost his race seat in Mexico, so half her team now scores zero.</p></div>
-   <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>5th place: 47 points</h3><p>Jane leads Nora by 47. Nora's 79 in Vegas showed she can close that in one go; Jane's last-five average is 29.</p></div>
-   <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>Avoiding last: 35 points</h3><p>David trails Charlie by 35. Charlie managed just 3 in Las Vegas to David's 7.</p></div>
   </div>
  </div>
 </div></section>
@@ -524,41 +507,6 @@ bumpFig.addEventListener('pointermove', e => {
 });
 bumpFig.addEventListener('pointerleave', () => { hideTip(bumpFig); const bx = $('#bx'); if (bx) { bx.setAttribute('x1', -9); bx.setAttribute('x2', -9); } });
 
-/* ── podium gap chart ── */
-const base = byName['Margaret'];
-const gapSeries = [['Alyssa', 'var(--s1)'], ['Cecelia', 'var(--s3)']].map(([n, c]) => ({ n, c, v: byName[n].cum.map((v, i) => v - base.cum[i]) }));
-$('#gapLegend').innerHTML = gapSeries.map(s => `<span><i style="background:${s.c}"></i>${s.n}</span>`).join('') + `<span><i style="background:var(--s2)"></i>Margaret (zero line)</span>`;
-let GG = null;
-function drawGap() {
-  const s = $('#gap'), W = s.clientWidth, H = s.clientHeight; if (!W) return;
-  const small = W < 520, m = { l: 44, r: small ? 98 : 104, t: 14, b: 30 };
-  const all = gapSeries.flatMap(s => s.v).concat([0]);
-  const lo = Math.floor(Math.min(...all) / 25) * 25, hi = Math.ceil(Math.max(...all) / 25) * 25;
-  const step = (W - m.l - m.r) / (N - 1);
-  const x = i => m.l + i * step, y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
-  GG = { m, step, x };
-  let g = '';
-  for (let v = lo; v <= hi; v += 25) g += `<line class="${v === 0 ? 'gl' : 'gl'}" x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}"/><text class="ax" x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? '+' + v : fmt(v)}</text>`;
-  R.forEach((r, i) => { if (!small || i % 4 === 0 || i === N - 1) g += `<text class="ax" x="${x(i)}" y="${H - 8}" text-anchor="middle">${r}</text>`; });
-  g += `<line style="stroke:var(--s2);stroke-width:2.5" x1="${m.l}" x2="${W - m.r}" y1="${y(0)}" y2="${y(0)}"/>`;
-  gapSeries.forEach(s => {
-    g += `<path class="ln" style="stroke:${s.c}" d="${s.v.map((v, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1)).join('')}"/>`;
-    g += `<circle class="ring" r="5" cx="${x(N - 1)}" cy="${y(s.v[N - 1])}" style="fill:${s.c}"/><text class="lab on" x="${x(N - 1) + 10}" y="${y(s.v[N - 1]) + 4}">${s.n} ${sgn(s.v[N - 1])}</text>`;
-  });
-  g += `<text class="lab on" x="${x(N - 1) + 10}" y="${y(0) + 4}">Margaret</text>`;
-  g += `<line id="gx" class="cross" x1="-9" x2="-9" y1="${m.t}" y2="${H - m.b}"/>`;
-  s.innerHTML = g;
-}
-const gapFig = $('#gapFig');
-gapFig.addEventListener('pointermove', e => {
-  if (!GG) return;
-  const [px, py] = local(e, gapFig);
-  const i = Math.max(0, Math.min(N - 1, Math.round((px - GG.m.l) / GG.step)));
-  const gx = $('#gx'); gx.setAttribute('x1', GG.x(i)); gx.setAttribute('x2', GG.x(i));
-  showTip(gapFig, `<b>After ${esc(R[i])}</b><br>` + gapSeries.map(s => `${s.n}: ${sgn(s.v[i])} on Margaret`).join('<br>') + `<br>Margaret: ${base.cum[i]} pts`, px, py);
-});
-gapFig.addEventListener('pointerleave', () => { hideTip(gapFig); const gx = $('#gx'); if (gx) { gx.setAttribute('x1', -9); gx.setAttribute('x2', -9); } });
-
 /* ── heat sheet ── */
 function heat(v) {
   const p = Math.round(Math.min(Math.abs(v) / 80, 1) * 100);
@@ -639,7 +587,6 @@ $('#teamCards').innerHTML = teams.map((t, i) => {
 
 drawChips();
 const roBump = new ResizeObserver(drawBump); roBump.observe($('#bump'));
-const roGap = new ResizeObserver(drawGap); roGap.observe($('#gap'));
 const roDots = new ResizeObserver(drawDots); roDots.observe($('#dots'));
 }
 </script>
