@@ -3,93 +3,116 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>F1 Fantasy 2026</title>
-<meta name="description" content="14 race weekends since the last update. Alyssa took 2nd, Jane climbed to 5th and David slid to last. Two races left.">
+<title>F1 Fantasy 2026 · Season review</title>
+<meta name="description" content="Final standings and the full story of the 2026 Scuderia Socials season: Timo champion, Alyssa's comeback to 2nd, Jane beats Nora to 5th by 5 points.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tconrady.github.io/f1_2026/">
-<meta property="og:title" content="Two races left: who finishes 2nd and 3rd?">
-<meta property="og:description" content="14 race weekends since the last update: Alyssa took 2nd, Jane climbed to 5th and David slid to last. Two races left.">
-<meta property="og:image" content="https://tconrady.github.io/f1_2026/preview.png?v=20261128b">
+<meta property="og:title" content="Season review: how the 2026 league was won">
+<meta property="og:description" content="Timo won by 171. Alyssa came from 7th to 2nd. Jane beat Nora to 5th by 5 points. The full 2026 season, explained.">
+<meta property="og:image" content="https://tconrady.github.io/f1_2026/preview.png?v=20261211">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="League standings now, with places moved since June: Timo 1st, Alyssa 2nd (up 1), Margaret 3rd (down 1), Cecelia 4th (up 1), Jane 5th (up 2), Nora 6th (down 2), Mary Beth 7th (down 1), Jay 8th (up 1), Sarah 9th (up 1), Charlie 10th (up 1), David 11th (down 3).">
+<meta property="og:image:alt" content="F1 Fantasy 2026 league standings">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a pit-wall briefing — terse, numerate, a little cheeky in the call-outs.
-   IDEA: the F1 broadcast graphics package: timing tower, race-control notes, timing sheets.
-   PICTURE: a live timing tower of the league, then a position chart and a round-by-round heat sheet.
-   COLOUR and TYPE: white paper by day, carbon by night; F1 red only for race-control flags; Titillium Web throughout.
-   LAYOUT: finding as title, tower + key gaps in the first screen, then sections that each state their point. */
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#101016);--panel:light-dark(#f4f4f6,#191921);--ink:light-dark(#15151e,#f1f1f4);--ink2:light-dark(#5b5b69,#a3a3b2);
---line:light-dark(#e2e2e8,#2a2a36);--mutel:light-dark(#cdcdd6,#3b3b4a);--red:#e10600;--carbon:light-dark(#15151e,#22222d);
+--line:light-dark(#e2e2e8,#2a2a36);--mutel:light-dark(#cdcdd6,#3b3b4a);--red:#e10600;--carbon:light-dark(#15151e,#1c1c26);
 --s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05);--s5:light-dark(#ee7fac,#e24d8b);
---pos:light-dark(#1b64be,#2f7fdd);--neg:light-dark(#d23b3c,#d0494a);--mid:light-dark(#efeff2,#2a2a34);
---up:light-dark(#0a7d1f,#3ccf5a);--dn:light-dark(#c62828,#ff6b6b)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+--pos:light-dark(#1b64be,#2f7fdd);--neg:light-dark(#d23b3c,#d0494a);--mid:light-dark(#efeff2,#2a2a34)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Titillium Web",system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
-.fig{position:relative;min-height:340px}.fig>svg,.fig>canvas{position:absolute;inset:0;width:100%;height:100%}
-pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}html{scroll-padding-top:72px;scroll-behavior:smooth}
-h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:900;margin:0 0 10px;text-wrap:balance}
-h2{font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:700;margin:0 0 6px;text-wrap:balance}
-.lede{color:var(--ink2);margin:0 0 22px;max-width:70ch}
-.meta{color:var(--ink2);font-size:15px;margin:0 0 26px}
-.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
-nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
-nav a{color:var(--ink2);text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:8px;min-height:44px;display:flex;align-items:center}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Titillium Web",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+h1{font-size:clamp(34px,5.6vw,64px);line-height:1.02;font-weight:900;margin:0 0 14px;text-wrap:balance;max-width:18ch}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.08;font-weight:900;margin:0 0 14px;text-wrap:balance;max-width:24ch}
+.sk{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+.lede{color:var(--ink2);margin:0 0 22px;max-width:68ch}
+p{max-width:64ch}
+section+section{border-top:1px solid var(--line)}
+.hero{background:#15151e;color:#f1f1f4;padding:clamp(36px,6vw,80px) max(5vw,16px) clamp(32px,5vw,64px);border-top:10px solid var(--red)}
+.kick{font-size:15px;color:#a3a3b2;margin:0 0 18px;letter-spacing:.04em}.kick span{color:#fff;font-weight:700;margin-right:6px}
+.dek{font-size:clamp(18px,2vw,22px);color:#c9c9d6;max-width:56ch;margin:0 0 34px}
+.podwrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+@media(max-width:820px){.podwrap{grid-template-columns:minmax(0,1fr)}}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end}
+.pd{text-align:center}.pd .nm{font-weight:900;font-size:clamp(20px,2.6vw,28px);line-height:1.1}.pd .pt{color:#a3a3b2;font-size:15px;margin-bottom:8px}
+.pd .blk{border-radius:8px 8px 0 0;display:flex;align-items:flex-start;justify-content:center;padding-top:10px;font-weight:900;font-size:clamp(34px,5vw,56px);color:#15151e}
+.pd .dr{font-size:13px;color:#a3a3b2;margin-top:6px}
+.rest{list-style:none;margin:0;padding:0;counter-reset:r 3;columns:2;column-gap:24px}
+@media(max-width:480px){.rest{columns:1}}
+.rest li{counter-increment:r;display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid #ffffff14;break-inside:avoid;font-size:17px}
+.rest li::before{content:counter(r);font-weight:900;color:#7d7d8c;width:1.4em;text-align:right}
+.rest li b{font-weight:600}.rest li span{margin-left:auto;font-variant-numeric:tabular-nums;color:#c9c9d6}
+nav.scroll{display:flex;gap:4px;padding:8px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);overflow-x:auto}
+nav a{flex:none;color:var(--ink2);text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:8px;min-height:44px;display:flex;align-items:center}
 nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--panel)}
 @media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
 a:focus-visible,button:focus-visible{outline:3px solid var(--s1);outline-offset:2px}
-.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
-.tower{background:#15151e;color:#f1f1f4;border-radius:14px;padding:10px 8px 12px;box-shadow:0 18px 40px -24px #000a}
-.trow{display:grid;grid-template-columns:28px 5px minmax(0,1fr) 52px 58px 64px 44px;gap:10px;align-items:center;padding:7px 10px;border-radius:8px;color:inherit;text-decoration:none}
-.trow.head{font-size:13px;color:#9a9aab;padding-block:4px 8px}
-a.trow:hover,a.trow:focus-visible{background:#ffffff14}
-.trow .pos{font-weight:900;font-size:18px;text-align:center}.trow .stripe{height:30px;border-radius:2px}
-.trow b{font-size:17px;display:block;line-height:1.15}.trow small{color:#a3a3b2;font-size:13px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.trow .pts{font-weight:900;font-size:19px}.trow .int,.trow .last{color:#c9c9d6}
-.up{color:#3ccf5a}.dn{color:#ff6b6b}.flat{color:#7d7d8c}
-.trow+.trow:not(.head){border-top:1px solid #ffffff10}
-.hero .call+.call{margin-top:12px}
-@media(max-width:480px){.lastx{display:none}.trow{grid-template-columns:24px 4px minmax(0,1fr) 44px 48px 34px;gap:7px}.trow .last{display:none}}
-@media(prefers-reduced-motion:no-preference){a.trow{animation:in .5s both;animation-delay:calc(var(--i)*45ms)}@keyframes in{from{opacity:0;transform:translateX(-14px)}}}
-.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}
-.kpi{background:var(--panel);border-radius:12px;padding:14px 16px}
-.kpi .v{font-size:clamp(30px,4vw,40px);font-weight:900;line-height:1}.kpi .l{font-size:14px;color:var(--ink2);margin-top:6px;line-height:1.3}
-.call{background:var(--carbon);color:#f1f1f4;border-radius:12px;padding:16px 18px}
-.call h3{display:flex;gap:8px;align-items:center;font-size:15px;margin:0 0 6px;font-weight:700;color:#fff}
-.call h3 svg{flex:none}.call p{margin:0;font-size:16px;color:#d9d9e3}.call p+p{margin-top:8px}
-.call strong{color:#fff}
-.stand{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
-.st p.lead{color:var(--ink)}
-.sbar{display:flex;gap:2px;height:12px;margin:14px 0 6px}.sbar span{display:block;height:100%}.sbar span:first-child{border-radius:4px 0 0 4px}.sbar span:last-child{border-radius:0 4px 4px 0}
-.skey{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;color:var(--ink2)}.skey i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
-.skey b{color:var(--ink);font-variant-numeric:tabular-nums}
-.hbar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:14px;margin:6px 0}.hbar div{height:12px;border-radius:0 4px 4px 0}.hbar b{text-align:right;font-variant-numeric:tabular-nums}
-.st ul{margin:12px 0 0;padding-left:18px;font-size:15px;line-height:1.45}.st li{margin:5px 0}.st .l5{margin:14px 0 4px}
-.st{background:var(--panel);border-radius:12px;padding:16px}
-.st .v{font-size:40px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}.st .t{font-weight:700;margin:8px 0 2px}.st p{margin:0;color:var(--ink2);font-size:15px;line-height:1.4}
-.split{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px;align-items:start}
-@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
-.calls{display:grid;gap:12px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
-.chip{font:600 15px "Titillium Web",sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink2);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;display:flex;gap:7px;align-items:center}
-.chip[aria-pressed=true]{color:var(--ink);border-color:var(--ink2)}.chip i{width:10px;height:10px;border-radius:50%;background:var(--mutel)}
-.hint{font-size:14px;color:var(--ink2);margin:6px 0 0}
-svg text{font-family:"Titillium Web",sans-serif}
-.ax{fill:var(--ink2);font-size:13px}.gl{stroke:var(--line)}.zero{stroke:var(--ink2)}
-.ln{fill:none;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}.ln.mute{stroke:var(--mutel);stroke-width:1.5}
-.lab{fill:var(--ink2);font-size:13px}.lab.on{fill:var(--ink);font-weight:700}
-.cross{stroke:var(--ink2);stroke-dasharray:3 3}.ring{stroke:var(--bg);stroke-width:2}
+.fig{position:relative;height:clamp(380px,48vw,520px)}.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bump .grid line{stroke:var(--line)}.bump text{fill:var(--ink2);font-size:12px}
+.bump .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke:var(--mutel)}.bump .ln.on{stroke-width:4}
+.bump .lab{font-size:13px;font-weight:600}.bump .lab.on{fill:var(--ink);font-weight:700}
+.bump .mk circle{fill:var(--red);stroke:var(--bg);stroke-width:3}.bump .mk text{fill:#fff;font-weight:900;font-size:13px;text-anchor:middle}
+.moments{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px 24px;counter-reset:m}
+.moments li{counter-increment:m;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;font-size:16px;line-height:1.45}
+.moments li::before{content:counter(m);width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.moments b{display:block}
+.story.alt{background:var(--panel)}.story.alt .panel{background:var(--bg)}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.sgrid.narrow{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+@media(max-width:860px){.sgrid,.sgrid.narrow{grid-template-columns:minmax(0,1fr)}.story.alt .sgrid>figure{order:2}}
+.panel{background:var(--panel);border-radius:16px;padding:20px 22px;margin:0}
+.big{font-size:clamp(64px,9vw,104px);font-weight:900;line-height:.9;margin-bottom:12px;color:var(--red)}.big small{display:block;font-size:16px;font-weight:600;color:var(--ink2);line-height:1.3;margin-top:8px}
+figure svg{display:block;width:100%;height:auto;overflow:visible}figcaption{font-size:14px;color:var(--ink2);margin-top:8px}
+.ch text{font-size:15px;fill:var(--ink2)}.ch .zl{stroke:var(--ink2);stroke-width:1.5}.ch .gl{stroke:var(--line)}
+.tlh{font-size:22px;margin:44px 0 14px}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:10px}
+.tl li{background:var(--panel);border-radius:12px;padding:14px 16px;border-left:4px solid var(--red)}
+.tl .yr{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.tl p{margin:4px 0 0;font-size:16px;line-height:1.5}
+.what{background:var(--bg);border-left:4px solid var(--red);padding:10px 14px;border-radius:0 8px 8px 0}
+.streak{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.streak div{background:var(--s2);color:#fff;border-radius:10px;padding:14px 4px;text-align:center}
+.streak b{display:block;font-size:clamp(26px,3vw,34px);font-weight:900;line-height:1}.streak small{font-size:13px;opacity:.9}.streak p{grid-column:1/-1;font-size:14px;color:var(--ink2);margin:4px 0 0;text-align:center}
+.dbars .trk{display:grid}.dbars .r{display:grid;grid-template-columns:6.5em minmax(0,1fr) 3.2em;gap:8px;align-items:center;margin:10px 0;font-size:15px}
+.dbars .r .who small{display:block;color:var(--ink2);font-size:13px;line-height:1.1}
+.dbars .n,.dbars .p{height:16px;display:flex;align-items:center}.dbars .n{justify-content:flex-end;border-right:1.5px solid var(--ink2)}
+.dbars .n i{display:block;height:100%;background:var(--neg);border-radius:4px 0 0 4px}.dbars .p i{display:block;height:100%;background:var(--pos);border-radius:0 4px 4px 0}
+.dbars b{text-align:right;font-variant-numeric:tabular-nums}
+.strip{display:grid;grid-template-columns:repeat(23,minmax(0,1fr));gap:3px;margin-top:8px}
+.strip div{aspect-ratio:1/1.6;border-radius:4px;display:flex;align-items:flex-end;justify-content:center;font-size:11px;color:#fff;font-weight:700;padding-bottom:2px}
+.strip span{font-size:10px;color:var(--ink2);text-align:center;writing-mode:vertical-rl;transform:rotate(180deg);justify-self:center}
+@media(max-width:600px){.strip div{font-size:0}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2);margin-top:10px}.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px}
+.aw{background:var(--panel);border-radius:12px;padding:16px 18px;border-top:3px solid var(--red)}
+.aw .ak{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin:0}
+.aw .an{font-size:22px;font-weight:900;margin:2px 0 4px;line-height:1.15}.aw p{margin:0;font-size:15px;line-height:1.45}
+.realgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start;margin-bottom:22px}@media(max-width:820px){.realgrid{grid-template-columns:minmax(0,1fr)}}
+.notes{margin:0;padding-left:20px}.notes li{margin:0 0 10px}
+.rt{list-style:none;margin:0;padding:0}.rt li{display:grid;grid-template-columns:1.8em minmax(0,1fr) auto;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:16px}
+.rt li:last-child{border-bottom:0}.rt .p{font-weight:900;color:var(--ink2)}.rt small{color:var(--ink2)}.rt .n{font-variant-numeric:tabular-nums;font-weight:700}
+.call{background:var(--carbon);color:#f1f1f4;border-radius:14px;padding:18px 22px}
+.call h3{display:flex;gap:8px;align-items:center;font-size:16px;margin:0 0 8px;color:#fff}.call p{margin:0 0 8px;color:#d9d9e3;max-width:none}.call p:last-child{margin:0}.call strong{color:#fff}
+.explain{display:flex;gap:10px;align-items:flex-start;border:2px dotted var(--mutel);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:15px;line-height:1.5;color:var(--ink2);max-width:82ch}
+.explain>svg{flex:none;margin-top:2px}.explain p{margin:0}.explain b{color:var(--ink)}
+.codes{font-size:14px;color:var(--ink2);margin-top:10px;line-height:1.6}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--ink2)}.stack td:empty{display:none}.dt td.num{text-align:start}}
+details.more{margin-top:10px}
+details.guide>summary{list-style:none;cursor:pointer;padding:16px 20px;min-height:44px;display:flex;gap:12px;align-items:center;font-weight:700;font-size:18px}
+details.guide>summary::-webkit-details-marker{display:none}
+details.guide>summary .chev{margin-left:auto;transition:transform .2s;font-size:14px;color:var(--ink2)}
+details.guide[open]>summary .chev{transform:rotate(180deg)}
+details.guide>summary small{font-weight:400;font-size:15px;color:var(--ink2)}
+details.guide .basics{padding:0 16px 16px}
+@media(max-width:600px){details.guide>summary{flex-wrap:wrap;row-gap:4px;position:relative;padding-right:44px}details.guide>summary small{order:3;flex-basis:100%}details.guide>summary .chev{position:absolute;right:18px;top:20px}}
+details.guide .bx{background:var(--bg)}
 .tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.35;padding:7px 10px;border-radius:8px;white-space:nowrap;z-index:3}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2);margin:0 0 8px}
-.legend span{display:flex;align-items:center;gap:6px}.legend i{width:16px;height:3px;border-radius:2px;display:inline-block}
 table{border-collapse:collapse;width:100%}
 .heat td,.heat th{padding:0;text-align:center;font-size:13px;font-variant-numeric:tabular-nums}
 .heat th{color:var(--ink2);font-weight:600;padding:4px 0;min-width:38px}
@@ -105,27 +128,6 @@ table{border-collapse:collapse;width:100%}
 .bar{display:grid;grid-template-columns:1fr 3fr;align-items:center;height:14px;min-width:120px}
 .bar .n{justify-self:end;height:10px;background:var(--neg);border-radius:4px 0 0 4px}.bar .p{height:10px;background:var(--pos);border-radius:0 4px 4px 0}
 .bar>div{display:flex;height:100%;align-items:center}.bar>div:first-child{justify-content:flex-end;border-right:1px solid var(--ink2)}
-.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
-.tc{background:var(--panel);border-radius:14px;padding:18px}
-.tc header{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.tc h3{margin:0;font-size:22px;line-height:1.1}.tc .tot{font-size:32px;font-weight:900;font-variant-numeric:tabular-nums}
-.tc .gap{color:var(--ink2);font-size:14px;margin:2px 0 12px}
-.dr{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 44px;gap:8px;align-items:center;font-size:14px;margin:4px 0}
-.dr span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.l5{display:flex;gap:4px;margin:12px 0}.l5 div{flex:1;border-radius:6px;padding:4px 0;text-align:center;font-size:13px;line-height:1.2;font-variant-numeric:tabular-nums}
-.l5 small{display:block;font-size:13px;opacity:.85}.l5 .inv{color:#fff}
-.tc p{margin:0;font-size:15px;line-height:1.5}
-.notes{color:var(--ink2);max-width:80ch}.notes a{color:inherit}
-.races{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:14px}
-@media(max-width:760px){.races{grid-template-columns:minmax(0,1fr)}}
-.race{background:var(--panel);border-radius:14px;padding:18px 20px;display:grid;align-content:start;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:start}
-.race .rn{grid-row:span 3;font-size:44px;font-weight:900;line-height:1;color:var(--red)}
-.race h3{margin:0;font-size:24px;line-height:1.1}.race .sub{color:var(--ink2);font-size:15px}
-.race dl{margin:8px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;font-size:15px}.race dt{color:var(--ink2)}.race dd{margin:0;font-weight:600}
-.race p{grid-column:1/-1;margin:10px 0 0;font-size:15px;line-height:1.5}
-.nosprint{background:var(--panel);border-radius:12px;padding:12px 16px;font-size:15px;margin-bottom:20px}
-.sum{font-size:18px;line-height:1.6;max-width:70ch;margin:8px 0 0}
-.since{margin-top:14px;background:var(--panel);border-radius:14px;padding:16px 20px}.since h2{font-size:22px;margin:0 0 6px}.since .sum{font-size:16px;margin:0 0 10px}.since .sum:last-child{margin-bottom:0}
 details.more{margin-top:6px}
 details.more>summary{display:inline-flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font-weight:700;font-size:15px;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;background:var(--panel)}
 details.more>summary::-webkit-details-marker{display:none}
@@ -135,250 +137,310 @@ details.more[open]>summary{margin-bottom:16px}
 .backup{position:fixed;right:16px;bottom:16px;z-index:30;font:700 15px "Titillium Web",system-ui,sans-serif;background:var(--carbon);color:#f1f1f4;border:1px solid #ffffff26;border-radius:999px;padding:10px 18px;min-height:44px;box-shadow:0 10px 28px -10px #000c;cursor:pointer;transition:opacity .35s,transform .35s}
 .backup.fade{opacity:0;transform:translateY(8px)}
 .backup:focus-visible{outline:3px solid var(--s1);outline-offset:2px}
-.call .bl{margin:10px 0 0;padding-top:10px;border-top:1px solid #ffffff1f}
 .qpts{font-size:15px;background:var(--bg);border-radius:8px;padding:8px 12px}
-.call .aq{margin:10px 0 0;color:#f1f1f4;font-size:15px}
-.watch{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
-.watch .call{display:flex;flex-direction:column}.watch .who{margin-top:auto;padding-top:12px;display:flex;flex-wrap:wrap;gap:6px}
-.watch .who span{font-size:13px;background:#ffffff1a;color:#f1f1f4;border-radius:999px;padding:3px 10px}
-.watch .stat{font-size:15px;color:#fff;font-weight:700;margin-bottom:6px}
-.gb{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:2px 0 4px}
-.gb b{font-size:48px;font-weight:900;color:#fff;line-height:1;font-variant-numeric:tabular-nums}.gb small{font-size:15px;color:#c9c9d6}
-.vd{margin-left:auto;font-size:14px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
-.vd.live{background:#3ccf5a26;color:#5fe07a}.vd.reach{background:#fbb31526;color:#fbc54a}.vd.long{background:#ffffff1a;color:#b9b9c6}
-.gaps{background:var(--panel);border-radius:14px;padding:18px 20px;margin-bottom:14px}
-.gaps h3{margin:0 0 2px;font-size:20px}.gaps>p{margin:0 0 12px;color:var(--ink2);font-size:15px}
-.grow{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) minmax(0,8.5em);gap:6px 14px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
-.grow .nm{font-size:15px;line-height:1.3}.grow .nm small{display:block;color:var(--ink2);font-size:13px}
-.track{position:relative;height:26px}
-.track .b2,.track .b1{position:absolute;left:0;top:7px;height:12px;border-radius:0 4px 4px 0}
-.track .b2{background:color-mix(in oklab,var(--s1) 32%,var(--panel));box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--s1) 70%,var(--panel))}.track .b1{background:var(--s1)}
-.track .gm{position:absolute;top:0;bottom:0;width:3px;margin-left:-1.5px;background:var(--ink);border-radius:2px}
-.gtag{font-size:14px;font-weight:700;white-space:nowrap}.gtag i{font-style:normal;margin-right:5px}
-.gtag.live{color:var(--up)}.gtag.reach{color:light-dark(#a06a00,#fbc54a)}.gtag.long{color:var(--ink2)}
-.grow .why{grid-column:2/-1;font-size:15px;line-height:1.45;margin-top:-2px}
-@media(max-width:600px){.grow{grid-template-columns:minmax(0,1fr) auto}.grow .track{grid-column:1/-1;order:3}.grow .why{grid-column:1/-1;order:4}}
 .basics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
 .bx{background:var(--panel);border-radius:12px;padding:16px 18px}.bx h3{margin:0 0 6px;font-size:18px}.bx p{margin:0;font-size:15px;line-height:1.5}.bx p+p{margin-top:6px}
 .bx.wide{grid-column:1/-1}.bx dl{margin:0;font-size:15px;line-height:1.45;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:4px 20px}.bx dt{font-weight:700}.bx dd{margin:0 0 6px;color:var(--ink2)}
-.tcap{font-size:13px;color:#a3a3b2;padding:10px 10px 0;line-height:1.45}
 .q{position:relative;display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin:0 2px 0 3px;padding:0;border:0;background:none;color:inherit;opacity:.55;cursor:pointer;vertical-align:-3px;border-radius:50%}
 .q::before{content:"";position:absolute;inset:-13px}
 .q:hover,.q:focus-visible,.q[aria-expanded=true]{opacity:1}
 #qpop{position:absolute;z-index:20;max-width:min(300px,calc(100vw - 24px));background:#15151e;color:#f1f1f4;border-radius:10px;padding:12px 14px;font-size:15px;line-height:1.45;box-shadow:0 12px 30px -10px #000c;border:1px solid #ffffff22}
 #qpop b{display:block;color:#fff;margin-bottom:3px}
 details.guide{background:var(--panel);border-radius:14px}
-details.guide>summary{list-style:none;cursor:pointer;padding:16px 20px;min-height:44px;display:flex;gap:12px;align-items:center;font-weight:700;font-size:18px}
-details.guide>summary::-webkit-details-marker{display:none}
-details.guide>summary .chev{margin-left:auto;transition:transform .2s;font-size:14px;color:var(--ink2)}
-details.guide[open]>summary .chev{transform:rotate(180deg)}
-details.guide>summary small{font-weight:400;font-size:15px;color:var(--ink2)}
-details.guide .basics{padding:0 16px 16px}
-@media(max-width:600px){details.guide>summary{flex-wrap:wrap;row-gap:4px}details.guide>summary small{order:3;flex-basis:100%}details.guide>summary{position:relative;padding-right:44px}details.guide>summary .chev{position:absolute;right:18px;top:20px}}
 details.guide .bx{background:var(--bg)}
-.explain{display:flex;gap:10px;align-items:flex-start;border:2px dotted var(--mutel);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:15px;line-height:1.5;color:var(--ink2);max-width:82ch}
-.explain>svg{flex:none;margin-top:2px}.explain p{margin:0}.explain b{color:var(--ink)}
-.explain.dk{border-color:#ffffff40;color:#a3a3b2;margin:12px 6px 2px;font-size:14px}.explain.dk b{color:#e6e6ee}
-.explain.tight{margin-top:10px}
-.codes{font-size:14px;color:var(--ink2);margin-top:10px;line-height:1.6}.notes li{margin:6px 0}
-section+section{border-top:1px solid var(--line)}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--ink2)}.stack td:empty{display:none}.dt td.num{text-align:start}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="qm" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.1 6.2a1.95 1.95 0 1 1 2.7 1.8c-.55.24-.8.6-.8 1.15v.45" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="8" cy="11.6" r=".9" fill="currentColor"/></symbol><symbol id="im" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.9" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="4.9" r=".95" fill="currentColor"/><path d="M8 7.4v4.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol><symbol id="flag" viewBox="0 0 16 16"><rect x="2" y="1" width="1.6" height="14" rx=".8" fill="#e10600"/><path d="M4 2h9l-2 3.5 2 3.5H4z" fill="#e10600"/></symbol></defs></svg>
-
-<header class="band" style="padding-bottom:20px">
+<header class="hero" id="top">
  <div class="wrap">
-  <p class="meta" id="meta"></p>
-  <h1>Three managers, two podium spots, two races</h1>
-  <p class="lede">Timo has all but wrapped up the title. Behind him, just 56 points split Alyssa, Margaret and Cecelia for 2nd and 3rd, and at the bottom David is 35 behind Charlie. <b>New after Qatar qualifying:</b> Margaret's Russell starts on pole, and she's already cut Alyssa's lead to 38.</p>
-  <div class="hero">
-   <div class="tower" role="table" aria-label="League standings">
-    <div class="trow head" role="row"><span>Pos</span><span></span><span>Team</span><span class="num">Pts</span><span class="num">Behind</span><span class="num last">Since Jun</span><span class="num">Move</span></div>
-    <div id="tower"></div>
-    <div class="explain dk" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p><b>Behind</b>: points behind the team one place above.<span class="lastx"> <b>Since Jun</b>: points scored in the 14 race weekends since the last update in June.</span> <b>Move</b>: places gained (▲) or lost (▼) in the league since June. Tap a team to jump to its card.</p></div>
-   </div>
-   <div>
-    <div class="kpis">
-     <div class="kpi"><div class="v num" style="text-align:left">43</div><div class="l">Margaret's gap to Alyssa for 2nd</div></div>
-     <div class="kpi"><div class="v num" style="text-align:left">13</div><div class="l">Cecelia's gap to Margaret for 3rd</div></div>
-     <div class="kpi"><div class="v num" style="text-align:left">47</div><div class="l">Nora's gap to Jane for 5th</div></div>
-     <div class="kpi"><div class="v num" style="text-align:left">35</div><div class="l">David's gap to Charlie to escape last</div></div>
-    </div>
-    <div class="since" id="since">
-     <h2>What you missed since June</h2>
- <p class="sum">Fourteen race weekends, quickly: Timo's Antonelli became F1's youngest-ever champion. <b>Alyssa</b> slipped to 7th in August, then Verstappen won four of the last six races and carried her up to 2nd, right past <b>Margaret</b>. <b>Jane</b> lost Hadjar for three races to a wrist he broke boxing. <b>Margaret</b> lost half her team when Haas dropped Ocon in Mexico; that seat has scored her zero since. And <b>Mary Beth</b> had the worst weekend since June, −35 in Madrid, when Hamilton and Stroll both retired with brake failures.</p>
- <p class="sum"><b>Alyssa</b> and <b>Margaret</b> are married, and their drivers can't stand each other. Verstappen and Russell have been feuding since 2024, and Las Vegas last weekend blew it up. After a run-in in practice, Russell said “somebody's got to stand up to that guy.” In the race they swapped the lead again and again, but Verstappen kept taking it straight back. Then Russell locked up trying to pass his own team-mate and hit the wall. Verstappen laughed on the team radio, and later said Russell is “so far below my level” that it doesn't make sense to engage with him and that watching him crash made his day.</p>
-    </div>
-   </div>
+  <p class="kick"><span>Scuderia Socials</span> F1 Fantasy 2026 · Season review</p>
+  <h1>Timo won it in March. Everyone else fought until December.</h1>
+  <p class="dek">23 race weekends, one runaway champion, a comeback nobody saw coming, F1's nastiest feud deciding 2nd place, and a 5-point photo finish.</p>
+  <div class="podwrap">
+   <div class="podium" id="podium" aria-label="Final podium"></div>
+   <ol class="rest" id="rest" start="4" aria-label="Places 4 to 11"></ol>
   </div>
  </div>
 </header>
 
 <nav class="scroll" aria-label="Sections">
- <a href="#since">Since June</a><a href="#watch">What to watch</a><a href="#standouts">Standouts</a><a href="#positions">Positions</a><a href="#rounds">Every weekend</a><a href="#spread">Consistency</a><a href="#drivers">Drivers</a><a href="#teams">Teams</a><a href="#basics">F1 guide</a>
+ <a href="#picture">The season</a><a href="#derby">The derby</a><a href="#five">Five points</a><a href="#summer">Ceil</a><a href="#anchors">Anchors</a><a href="#basement">The basement</a><a href="#awards">Awards</a><a href="#real">Real F1</a><a href="#numbers">All the numbers</a><a href="#basics">F1 guide</a>
 </nav>
 
-<section class="band" id="watch"><div class="wrap">
- <h2>What to watch in Qatar and Abu Dhabi</h2>
- <p class="lede">Two race weekends left, and half of the gaps below have been closed before, so most battles are still open.</p>
- <div class="races">
-  <article class="race"><div class="rn">R22</div><h3>Qatar Grand Prix</h3><div class="sub">Lusail · 57 laps of 5.419 km · under floodlights</div>
-   <dl><dt>Qualifying<button class="q" type="button" data-t="qualifying" aria-label="What is qualifying?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button></dt><dd><time data-iso="2026-11-28T21:00:00+03:00">Sat 28 Nov, 21:00 track time</time></dd><dt>Race</dt><dd><time data-iso="2026-11-29T19:00:00+03:00">Sun 29 Nov, 19:00 track time</time></dd></dl>
-   <p><strong>Qualifying is done.</strong> Mercedes locked out the front row: Russell (Margaret) on pole<button class="q" type="button" data-t="pole" aria-label="What is pole position?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>, Antonelli (Timo) second. Norris (Jay) and Piastri (Nora) start 3rd and 4th, and Hadjar (Jane) beat his team-mate Verstappen (Alyssa), 5th to 6th. Leclerc (Cecelia) is only 7th. Pérez (Alyssa) starts last.</p>
-   <p class="qpts"><b>Already scored in qualifying:</b> Margaret 10 · Timo 9 · Jay 8 · Jane 7 · Nora 7 · Alyssa 5 · Cecelia 4 · Charlie 3 · Mary Beth 2 · Sarah 0 · David 0</p>
-   <p><b>What it means:</b> a good start for Margaret in both her fights. Drivers starting near the back, like Pérez, Stroll (20th), Alonso (19th), Sainz (16th) and Albon (17th), can win back points by gaining places<button class="q" type="button" data-t="places" aria-label="What is places gained?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>, but they're also where crashes tend to happen.</p></article>
-  <article class="race"><div class="rn">R23</div><h3>Abu Dhabi Grand Prix</h3><div class="sub">Yas Marina · 58 laps of 5.281 km · twilight finale</div>
-   <dl><dt>Qualifying</dt><dd><time data-iso="2026-12-05T18:00:00+04:00">Sat 5 Dec, 18:00 track time</time></dd><dt>Race</dt><dd><time data-iso="2026-12-06T17:00:00+04:00">Sun 6 Dec, 17:00 track time</time></dd></dl>
-   <p><strong>The season finale.</strong> In real F1<button class="q" type="button" data-t="real" aria-label="What is the real championship?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>, Antonelli (Timo) has already won the championship and Mercedes the team title. But the places behind them in the real standings are still up for grabs, so most of our drivers have something to race for. <b>Nobody will be cruising.</b></p></article>
- </div>
- 
- <div class="gaps">
-  <h3 id="gapsHead"></h3>
-  <div class="explain" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p>Each row is a team chasing the one above it. The <b>upright line</b> is today's gap. The bars show the most the chaser has ever beaten that rival by: in one weekend (<b>solid</b>) or over two in a row (<b>faded</b>). If a bar reaches the line, it's been done before. Gaps are as of after Las Vegas; qualifying is in the Qatar card above.</p></div>
-  <div class="legend"><span><i style="background:var(--s1);height:10px"></i>Solid: biggest win over the rival in one weekend</span><span><i style="background:color-mix(in oklab,var(--s1) 32%,var(--panel));height:10px"></i>Faded: biggest over two weekends in a row</span><span><i style="background:var(--ink);width:3px;height:14px"></i>Line: gap today</span></div>
-  <div id="gapRows"></div>
- </div>
- <div class="watch">
-  <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>Margaret vs Alyssa for 2nd</h3><div class="gb"><b>43</b><small>points behind</small><span class="vd live">● Very possible</span></div><p>Alyssa is the team in form: she has outscored Margaret by about 28 a weekend lately. But Margaret's driver Russell was second-fastest in both of Friday's practice sessions in Qatar, while Alyssa's Verstappen was sixth in the first one.</p><p class="aq"><b>After qualifying:</b> 38 behind. Russell starts on pole; Verstappen 6th and Pérez last.</p><p class="bl"><b>Bottom line:</b> Alyssa is still the favourite, but with Russell on pole and Verstappen 6th, Sunday is Margaret's best chance yet. Feud, round two.</p><div class="who"><span>Margaret</span><span>Alyssa</span></div></div>
-  <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>Cecelia vs Margaret for 3rd</h3><div class="gb"><b>13</b><small>points behind</small><span class="vd live">● Very possible</span></div><p>Over the last five weekends Cecelia has outscored Margaret by about 13 a weekend, exactly the gap. Margaret only has one driver left (Ocon lost his seat), so it's Russell alone against Cecelia's Leclerc and Bortoleto. Russell hit the wall in Vegas while chasing a top-three finish and slipped to ninth.</p><p class="aq"><b>After qualifying:</b> 19 behind. Leclerc starts 7th and Bortoleto 13th, against Russell on pole.</p><p class="bl"><b>Bottom line:</b> recent form points to Cecelia, but qualifying went Margaret's way. Cecelia needs Leclerc to move forward on Sunday.</p><div class="who"><span>Margaret</span><span>Cecelia</span></div></div>
-  <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>Nora vs Jane for 5th</h3><div class="gb"><b>47</b><small>points behind</small><span class="vd live">● Very possible</span></div><p>Nora's Piastri started Vegas way back in 17th and still finished third, which is how she scored 79. Jane's Hadjar was the fastest driver outside Mercedes in Friday's first practice in Qatar, but he was penalised in Vegas for holding up the queue behind the Safety Car<button class="q" type="button" data-t="sc" aria-label="What is the Safety Car?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>.</p><p class="aq"><b>After qualifying:</b> still 47. Piastri 4th and Colapinto 14th against Hadjar 5th and Lawson 10th.</p><p class="bl"><b>Bottom line:</b> Jane has the better recent form, so Nora needs another Vegas-sized weekend.</p><div class="who"><span>Jane</span><span>Nora</span></div></div>
-  <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>David vs Charlie to escape last</h3><div class="gb"><b>35</b><small>points behind</small><span class="vd live">● Very possible</span></div><p>Charlie's Lindblad spun off while the field was driving slowly behind the Safety Car<button class="q" type="button" data-t="sc" aria-label="What is the Safety Car?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button> in Vegas, which left Charlie with just 3 points. Fun side plot: David's Sainz and Charlie's Alonso, both Spanish, went into Vegas level on points in the real championship<button class="q" type="button" data-t="real" aria-label="What is the real championship?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>.</p><p class="aq"><b>After qualifying:</b> 38 behind. Charlie's Lindblad starts 8th; both of David's drivers start 16th and 17th.</p><p class="bl"><b>Bottom line:</b> David has the better recent form, but qualifying was bad for him. He needs Sainz and Albon to climb a long way.</p><div class="who"><span>David</span><span>Charlie</span></div></div>
-  <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>Jay vs Mary Beth for 7th</h3><div class="gb"><b>74</b><small>points behind</small><span class="vd reach">● In reach</span></div><p>Both teams pair a top driver with one who keeps losing points: Norris and Bottas for Jay, Hamilton and Stroll for Mary Beth. Both had big Vegas weekends (Jay 63, Mary Beth 55). A single crash (a DNF<button class="q" type="button" data-t="dnf" aria-label="What is a DNF?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>) costs around 20 points, so one bad weekend for Stroll could swing this a long way.</p><p class="aq"><b>After qualifying:</b> 68 behind. Norris starts 3rd; Hamilton 9th and Stroll 20th.</p><p class="bl"><b>Bottom line:</b> Mary Beth is the favourite; Jay needs two good weekends or a Stroll crash.</p><div class="who"><span>Jay</span><span>Mary Beth</span></div></div>
-  <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>Real F1's race for 3rd is all our drivers</h3><div class="gb"><b>17</b><small>real F1 points (not fantasy) cover four of our drivers</small></div><div class="stat">Real championship<button class="q" type="button" data-t="real" aria-label="What is the real championship?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>: Hamilton (Mary Beth) 267 · Russell (Margaret) 264 · Norris (Jay) 264 · Leclerc (Cecelia) 250</div><p>This is F1's actual season table, not our fantasy points. Verstappen is comfortably 2nd, but third place is wide open, and a race win is worth 25 real points. Expect these four to push hard, which is good news for the four of us who own them.</p><p class="bl"><b>Bottom line:</b> expect big efforts from Mary Beth's, Margaret's, Jay's and Cecelia's top drivers.</p><div class="who"><span>Mary Beth</span><span>Margaret</span><span>Jay</span><span>Cecelia</span></div></div>
- </div>
+<section class="band" id="picture"><div class="wrap">
+ <p class="sk">The whole season in one picture</p>
+ <h2>Timo took the lead in race two and never gave it back. Below him, everything moved.</h2>
+ <p class="lede">Each line is a team's place in the league after every race weekend. The numbered dots are the moments that changed things.</p>
+ <div class="fig" id="bumpFig"><svg id="bump" role="img" aria-label="League position of every team after each of the 23 race weekends, with six key moments marked"></svg></div>
+ <ol class="moments" id="moments"></ol>
 </div></section>
 
-<section class="band" id="standouts"><div class="wrap">
- <h2>Six numbers that tell the season</h2>
- <p class="lede">Race codes like SGP<button class="q" type="button" data-t="codes" aria-label="What is a race code?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button> stand for race weekends.</p>
- <div class="stand">
-  <div class="st"><div class="v">813</div><div class="t">Kimi Antonelli · Timo's first pick</div>
-   <p class="lead">The most points of any driver in the league, 126 more than Verstappen, and he hasn't lost a single point to a crash or breakdown all season. He also won the real F1 championship this year.</p>
-   <div class="sbar" aria-hidden="true"><span style="width:72.4%;background:var(--s1)"></span><span style="width:20.8%;background:var(--s2)"></span><span style="width:6.8%;background:var(--s3)"></span></div>
-   <div class="skey"><span><i style="background:var(--s1)"></i>Races <b>589</b></span><span><i style="background:var(--s2)"></i>Qualifying <b>169</b></span><span><i style="background:var(--s3)"></i>Sprints<button class="q" type="button" data-t="sprint" aria-label="What is a sprint?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button> <b>55</b></span></div>
-   <ul><li>40 or more points in 7 of 21 weekends; below zero only once (−4 in Barcelona).</li><li>90 points from setting the fastest lap<button class="q" type="button" data-t="fl" aria-label="What is the fastest lap?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button> and 30 from Driver of the Day<button class="q" type="button" data-t="dotd" aria-label="What is Driver of the Day?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button> votes.</li></ul></div>
-
-  <div class="st"><div class="v">251</div><div class="t">Alyssa, last five weekends</div>
-   <p class="lead">The best form in the league, 75 more than the next-best team over the same stretch (Cecelia, 176). It took her past Margaret into 2nd.</p>
-   <div class="l5" aria-label="Alyssa's last five weekends"><div style="background:color-mix(in oklab,var(--pos) 55%,var(--mid))"><small>SGP</small><b>44</b></div><div style="background:color-mix(in oklab,var(--pos) 34%,var(--mid))"><small>USA</small><b>27</b></div><div class="inv" style="background:color-mix(in oklab,var(--pos) 83%,var(--mid))"><small>MEX</small><b>66</b></div><div class="inv" style="background:color-mix(in oklab,var(--pos) 89%,var(--mid))"><small>BRA</small><b>71</b></div><div style="background:color-mix(in oklab,var(--pos) 54%,var(--mid))"><small>LVS</small><b>43</b></div></div>
-   <ul><li>Verstappen scored 254 in those five weekends, more than the team's whole total, because Pérez was at −3 over the same stretch.</li><li>In real F1, Verstappen has won four of the last six races, including Las Vegas.</li></ul></div>
-
-  <div class="st"><div class="v">−300</div><div class="t">Points Lance Stroll has lost to not finishing<button class="q" type="button" data-t="dnf" aria-label="What is a DNF?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button></div>
-   <p class="lead">The worst in the league. Take those penalties away and Stroll would be on +138 for the season instead of −162.</p>
-   <div class="hbar"><span>Overtaking</span><div style="width:33.3%;background:var(--pos)"></div><b>+100</b></div>
-   <div class="hbar"><span>Not finishing</span><div style="width:100%;background:var(--neg)"></div><b>−300</b></div>
-   <ul><li>Below zero in 14 of his 21 weekends.</li><li>Next worst: Bottas (Jay) −220, then Albon (David) and Alonso (Charlie) at −150 each.</li></ul></div>
-
-  <div class="st"><div class="v">79</div><div class="t">Nora in Las Vegas</div>
-   <p class="lead">Nora's best weekend of the season, just six weeks after her worst (−22 in Singapore). No team has swung further.</p>
-   <div class="sbar" aria-hidden="true"><span style="width:72.2%;background:var(--s1)"></span><span style="width:27.8%;background:var(--s2)"></span></div>
-   <div class="skey"><span><i style="background:var(--s1)"></i>Piastri <b>57</b></span><span><i style="background:var(--s2)"></i>Colapinto <b>22</b></span></div>
-   <ul><li>Piastri started 17th and finished 3rd, and every place gained<button class="q" type="button" data-t="places" aria-label="What is places gained?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button> earns fantasy points.</li></ul></div>
-
-  <div class="st"><div class="v">8</div><div class="t">Points between Jane's two drivers</div>
-   <p class="lead">The most evenly matched pair in the league: Lawson 275, Hadjar 267. Every other team leans heavily on one driver.</p>
-   <div class="sbar" aria-hidden="true"><span style="width:50.7%;background:var(--s1)"></span><span style="width:49.3%;background:var(--s2)"></span></div>
-   <div class="skey"><span><i style="background:var(--s1)"></i>Lawson <b>275</b></span><span><i style="background:var(--s2)"></i>Hadjar <b>267</b></span></div>
-   <ul><li>When Hadjar broke his wrist, Lawson was promoted into his Red Bull seat and scored 53 in the three races Hadjar missed.</li></ul></div>
-
-  <div class="st"><div class="v">57</div><div class="t">David's points since June</div>
-   <p class="lead">The fewest in the league by far, 110 fewer than the next-lowest (Charlie, 167). It took David from 8th to last.</p>
-   <div class="hbar"><span>Sainz</span><div style="width:100%;background:var(--pos)"></div><b>+73</b></div>
-   <div class="hbar"><span>Albon</span><div style="width:21.9%;background:var(--neg)"></div><b>−16</b></div>
-   <ul><li>Below zero in 6 of those 14 weekends; the best was 31 at Monza.</li></ul></div>
- </div>
-</div></section>
-
-<section class="band" id="positions"><div class="wrap">
- <h2>Alyssa's climb is the story of the second half</h2>
- <div class="explain" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p>Each line shows where a team stood in the league after every race weekend (1 = top). Pick up to five teams with the buttons to highlight them; hover or tap the chart for details.</p></div>
- <div class="split">
+<section class="band story" id="derby"><div class="wrap">
+ <div class="sgrid">
   <div>
-   <div class="chips" id="chips"></div>
-   <div class="fig" id="bumpFig" style="min-height:400px"><svg id="bump" role="img" aria-label="League position after each race weekend for all teams"></svg><div class="tip" hidden></div></div>
-   <div class="codes" id="codes"></div>
+   <p class="sk">Alyssa vs Margaret</p>
+   <h2>The household derby</h2>
+   <p>Alyssa's Verstappen and Margaret's Russell have the nastiest feud in F1: three years of crashes, penalties, protests and insults. This year it decided 2nd place in our league.</p>
+   <p>For most of the season it wasn't close. Russell won the opener, Margaret sat 2nd for 18 straight weekends, and in September she was 155 points ahead of her wife. Then Verstappen won five of the last eight races, Margaret's second seat went blank when Haas dropped Ocon, and Alyssa passed her in Brazil.</p>
+   <p>The finale was pure feud. After Las Vegas, Verstappen said Russell is “so far below my level” that it doesn't make sense to engage with him. Two weeks later he won in Abu Dhabi, Russell was 4th, and Alyssa finished 91 points ahead of her wife.</p>
   </div>
-  <div class="calls">
-   <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>From 7th to 2nd</h3><p>Alyssa was <strong>7th after Zandvoort</strong>. Eight weekends later she passed Margaret in São Paulo, with Verstappen scoring 174 in the last three weekends alone.</p></div>
-   <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>Out front almost all year</h3><p>Timo has led the league after every race weekend since China, the second race. Alyssa was top only after the first one.</p></div>
-   <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>The basement</h3><p>Charlie has spent <strong>10 weekends in last place</strong>, but David has owned 11th since Azerbaijan. So the bottom spot has already changed hands, and could again.</p></div>
-  </div>
+  <figure class="panel">
+   <div class="big">246<small>point swing in nine weekends</small></div>
+   <svg id="derbyChart" viewBox="0 0 600 230" role="img" aria-label="Alyssa's points minus Margaret's after each weekend: below zero until Brazil, then above"></svg>
+   <figcaption>Alyssa's total minus Margaret's after each weekend. Below the line, Margaret was ahead.</figcaption>
+  </figure>
  </div>
 </div></section>
 
-<section class="band" id="rounds"><div class="wrap">
- <h2>Every team, every weekend</h2>
- <p class="lede">Some weekends hand out far more points than others: the league averaged 38 a team in Las Vegas but only 11 in Monaco. So a big score in one weekend isn't always as impressive as it looks.</p>
- <details class="more" open><summary>Show the full table</summary>
- <div class="explain" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p>Each row is a team and each column one race weekend, in order. Blue means a good weekend, red a weekend that lost points; the stronger the colour, the bigger the number. Hover a cell to see both drivers’ scores.</p></div>
- <div class="scroll"><table class="heat" id="heat"></table></div>
- <div class="grad"><span>−40</span><b></b><span>80+</span></div>
- </details>
- </div></section>
-
-<section class="band" id="spread"><div class="wrap">
- <h2>Timo is the only team that never went negative</h2>
- <p class="lede">Timo’s worst weekend was +3. Every other team has had at least one weekend in the red. Never having a bad weekend is a big part of why he's so far ahead.</p>
- <div class="explain" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p>Each dot is one race weekend’s score. The upright tick marks a typical weekend for that team (the median<button class="q" type="button" data-t="median" aria-label="What is the median?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>). Widely spread dots mean an up-and-down season.</p></div>
- <div class="split">
+<section class="band story alt" id="five"><div class="wrap">
+ <div class="sgrid">
+  <figure class="panel">
+   <div class="big">5<small>points between 5th and 6th after 23 weekends</small></div>
+   <svg id="fiveChart" viewBox="0 0 600 230" role="img" aria-label="Jane's lead over Nora after each of the last six weekends"></svg>
+   <figcaption>Jane's lead over Nora after each of the last six weekends.</figcaption>
+  </figure>
   <div>
-   <div class="legend"><span><i style="width:10px;height:10px;border-radius:50%;background:var(--s1);opacity:.6"></i>One weekend</span><span><i style="width:3px;height:14px;background:var(--ink)"></i>Typical weekend (median)</span></div>
-   <div class="fig" id="dotFig" style="min-height:380px"><svg id="dots" role="img" aria-label="Spread of weekend scores for each team"></svg><div class="tip" hidden></div></div>
-  </div>
-  <div class="calls">
-   <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>Top-scorers</h3><p>Alyssa, Cecelia and Timo have each had the league's top score of the weekend five times. Jay, Sarah, Charlie and David are still waiting for one.</p></div>
+   <p class="sk">Jane vs Nora</p>
+   <h2>Five points</h2>
+   <p>Jane had the league's most even pair all year: Hadjar finished on 289 and Lawson on 287. Even when Hadjar broke his wrist boxing in August, Lawson took his Red Bull seat and scored 53 in the three races Hadjar missed.</p>
+   <p>After Brazil, Jane led Nora by 107. Then Piastri caught fire: Nora scored 79 in Las Vegas, 40 in Qatar and 36 in Abu Dhabi.</p>
+   <p>In the finale Hadjar took his first pole, and Piastri was leading with two laps to go when Verstappen passed him for the win. A win is worth 7 more points than 2nd. Jane finished 5 ahead.</p>
   </div>
  </div>
 </div></section>
 
-<section class="band" id="drivers"><div class="wrap">
- <h2>Two drivers have cost their teams 298 points</h2>
- <p class="lede">Stroll and Bottas are the only drafted drivers below −100 for the season, which means their teams would be better off with an empty seat.</p>
- <details class="more"><summary>Show all 22 drivers</summary>
- <div class="explain" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p><b>Lost to DNFs</b> is points lost to not finishing races<button class="q" type="button" data-t="dnf" aria-label="What is a DNF?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>. Click a column heading to sort the table.</p></div>
- <div class="scroll"><table class="dt stack" id="dt"></table></div>
+<section class="band story" id="summer"><div class="wrap">
+ <div class="sgrid narrow">
+  <div>
+   <p class="sk">Cecelia</p>
+   <h2>The summer belonged to Ceil</h2>
+   <p>Leclerc won Silverstone in July, and Cecelia went on to have the top score in four straight weekends, from Britain to the Netherlands. Nobody else put together a run like it. For a while Ceil looked like the one to catch Margaret.</p>
+   <p>It came down to the last race. Cecelia needed to beat Margaret by 22, but Bortoleto's Audi stopped with a hydraulic failure and she scored −2. She finished 4th, 45 short.</p>
+  </div>
+  <div class="streak" id="streak" aria-label="Cecelia's scores from Britain to the Netherlands"></div>
+ </div>
+</div></section>
+
+<section class="band story alt" id="anchors"><div class="wrap">
+ <div class="sgrid">
+  <div>
+   <p class="sk">Mary Beth and Jay</p>
+   <h2>Great driver, shame about the team-mate</h2>
+   <p>MB had Hamilton, the third-highest scorer in the whole league, who won his first race for Ferrari in Barcelona. Jay had Norris, who won three races. Both finished below the middle of the table anyway.</p>
+   <p>Stroll's Aston Martin broke down so often that he lost 320 points just to races he didn't finish. Bottas, in Cadillac's first season, wasn't much better. Hamilton and Norris each scored more than their team's whole total.</p>
+   <p class="what"><b>What if?</b> With an empty second seat, MB would have finished 5th instead of 7th.</p>
+  </div>
+  <figure class="panel">
+   <div id="anchorBars" class="dbars"></div>
+   <figcaption>Season points for each driver.</figcaption>
+  </figure>
+ </div>
+</div></section>
+
+<section class="band story" id="basement"><div class="wrap">
+ <p class="sk">Charlie and David</p>
+ <h2>The basement changed hands eight times</h2>
+ <p class="lede">Charlie spent 12 weekends at the bottom, David 8, Sarah 2 and Jay 1. In Qatar, Charlie and David were a single point apart. In Abu Dhabi, Lindblad spun out on the first lap, and Charlie finished last by 20.</p>
+ <div class="strip" id="strip" aria-label="Who was in last place after each weekend"></div>
+ <div class="legend" id="stripKey"></div>
+</div></section>
+
+<section class="band" id="awards"><div class="wrap">
+ <p class="sk">Awards night</p>
+ <h2>The rest of the season, in trophies</h2>
+ <div class="awards">
+  <div class="aw"><p class="ak">Drive of the year</p><p class="an">Antonelli at Monza</p><p>93 points in one weekend, the most any driver scored all season. Timo got 97.</p></div>
+  <div class="aw"><p class="ak">Wildest weekend</p><p class="an">Las Vegas</p><p>The league averaged 38 points a team, the most of any weekend.</p></div>
+  <div class="aw"><p class="ak">Quietest weekend</p><p class="an">Monaco</p><p>11 points a team on average. Jay scored −37.</p></div>
+  <div class="aw"><p class="ak">Worst weekend</p><p class="an">Charlie in Canada</p><p>−42: Alonso scored −26 and Lindblad −16.</p></div>
+  <div class="aw"><p class="ak">Most weekend wins</p><p class="an">Timo and Alyssa</p><p>Six top scores each. Jay, Sarah, David and Charlie never had one.</p></div>
+  <div class="aw"><p class="ak">Steadiest</p><p class="an">Margaret</p><p>Never outside the top three, and only one weekend below zero all year.</p></div>
+  <div class="aw"><p class="ak">Rollercoaster</p><p class="an">Nora</p><p>Her worst weekend (−22 in Singapore) and her best (79 in Las Vegas) came six weeks apart.</p></div>
+  <div class="aw"><p class="ak">Most improved</p><p class="an">Sarah</p><p>90 points before the summer break, 163 after it.</p></div>
+  <div class="aw"><p class="ak">Spotless</p><p class="an">Timo</p><p>The only team that never had a weekend below zero. His worst was +3.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="real"><div class="wrap">
+ <p class="sk">Meanwhile, in real F1</p>
+ <h2>A 20-year-old champion</h2>
+ <div class="realgrid">
+  <ul class="notes">
+   <li><b>Antonelli</b> (Timo) became F1's youngest champion at 20 years and 68 days, sealing it in Mexico with four races left, and won 10 races. He's the first Italian champion since 1953.</li>
+   <li><b>Hamilton</b> (Mary Beth) and <b>Leclerc</b> (Cecelia) spent the year clashing; Hamilton called out Leclerc's “do or die” attitude after they tangled in Mexico.</li>
+   <li><b>Piastri</b> (Nora) went the whole season without a win.</li>
+   <li><b>Cadillac</b> joined as F1's 11th team, with Pérez (Alyssa) and Bottas (Jay).</li>
+   <li><b>Red Bull</b> beat McLaren to 3rd among the teams by one point after Norris (Jay) got a penalty in the finale. McLaren plans to appeal.</li>
+  </ul>
+  <div class="panel"><p class="sk" style="margin-bottom:8px">Final real standings</p><ol class="rt" id="realTop"></ol></div>
+ </div>
+ <div class="call"><h3><svg width="16" height="16"><use href="#flag"/></svg>For next year's draft</h3>
+  <p>The 2027 grid looks almost the same; Ocon is out, replaced at Haas by rookie Rafael Câmara. Three things this season taught us:</p>
+  <p><strong>The top driver decides the podium.</strong> The top four teams got 77–95% of their points from one driver.</p>
+  <p><strong>The second driver decides the rest.</strong> Jane finished 5th without a top-seven driver.</p>
+  <p><strong>Avoid cars that break.</strong> Aston Martin and Cadillac drivers lost 860 points between them to races they didn't finish.</p></div>
+</div></section>
+
+<section class="band" id="numbers"><div class="wrap">
+ <p class="sk">All the numbers</p>
+ <h2>For the spreadsheet people</h2>
+ <details class="more"><summary>Every team, every weekend</summary>
+  <div class="explain" role="note"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p>Blue means a good weekend, red a weekend that lost points; the stronger the colour, the bigger the number. Hover a cell to see both drivers' scores.</p></div>
+  <div class="scroll"><table class="heat" id="heat"></table></div>
+  <div class="grad"><span>−40</span><b></b><span>80+</span></div>
+  <div class="codes" id="codes"></div>
+ </details>
+ <details class="more"><summary>All 22 drivers</summary>
+  <div class="explain" role="note"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p><b>Lost to DNFs</b> is points lost to races the driver didn't finish<button class="q" type="button" data-t="dnf" aria-label="What is a DNF?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button>. Click a column heading to sort.</p></div>
+  <div class="scroll"><table class="dt stack" id="dt"></table></div>
  </details>
 </div></section>
 
-<section class="band" id="teams"><div class="wrap">
- <h2>Team by team</h2>
- <div class="explain" role="note" aria-label="How to read this"><svg width="18" height="18" aria-hidden="true"><use href="#im"/></svg><p>Each card shows how many points the team's two drivers have scored this season, the team's last five weekends<button class="q" type="button" data-t="codes" aria-label="What is a race code?" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button> (blue good, red lost points), and a short verdict.</p></div>
- <div class="teams" id="teamCards"></div>
-</div></section>
 <section class="band" id="basics" ><div class="wrap">
  <details class="guide" id="guide"><summary>New to F1? The two-minute guide <small>How fantasy points work, and the words you'll see. Tap any <button class="q" type="button" data-t="example" aria-label="Example info button" aria-expanded="false"><svg width="16" height="16" aria-hidden="true"><use href="#qm"/></svg></button> next to a word for a quick definition.</small><span class="chev" aria-hidden="true">▼</span></summary>
  <div class="basics">
-  <div class="bx"><h3>How your team scores</h3><p>Each of us drafted two real F1 drivers. Every race weekend, the official F1 Fantasy game gives each driver points, and your team's score is the two added together. Scores on this page are per race weekend: 21 are done and 2 are left.</p></div>
+  <div class="bx"><h3>How your team scores</h3><p>Each of us drafted two real F1 drivers. Every race weekend, the official F1 Fantasy game gives each driver points, and your team's score is the two added together. Scores on this page are per race weekend, and there were 23 of them.</p></div>
   <div class="bx"><h3>What a race weekend looks like</h3><p><b>Friday: practice.</b> Warm-up sessions (FP1, FP2) that score nothing but show who's fast.</p><p><b>Saturday: qualifying.</b> A timed lap shootout that sets the starting order. The top 10 make the final part, called <b>Q3</b>. First place is <b>pole position</b>.</p><p><b>Sunday: the race.</b> Where most points are won and lost.</p></div>
-  <div class="bx"><h3>Where points come from</h3><p>Mostly from where a driver qualifies and where he finishes. Extras come from overtaking, gaining places from his starting spot, setting the <b>fastest lap</b> and winning <b>Driver of the Day</b>, a fan vote. Six weekends this year also had a <b>sprint</b>, a short Saturday race worth extra points. Qatar and Abu Dhabi don't.</p></div>
+  <div class="bx"><h3>Where points come from</h3><p>Mostly from where a driver qualifies and where he finishes. Extras come from overtaking, gaining places from his starting spot, setting the <b>fastest lap</b> and winning <b>Driver of the Day</b>, a fan vote. Six weekends this year also had a <b>sprint</b>, a short Saturday race worth extra points.</p></div>
   <div class="bx"><h3>How points are lost</h3><p>A <b>DNF</b> (did not finish: crashed or broke down) or <b>DQ</b> (disqualified) costs a big chunk, usually around −20. Dropping places during the race costs a little too. That's why a few drivers are below zero for the whole season.</p></div>
   <div class="bx wide"><h3>Words you'll see</h3><dl><div><dt>Grid penalty</dt><dd>Starting further back than you qualified, as a punishment.</dd></div><div><dt>Safety Car</dt><dd>A road car sent out after a crash; everyone must slow down and queue behind it.</dd></div><div><dt>One-two</dt><dd>One team finishing first and second.</dd></div><div><dt>The real championship</dt><dd>F1's actual season standings, using real race points, not our fantasy points.</dd></div></dl></div>
  </div>
  </details>
 </div></section>
-
-<button id="backup" class="backup" type="button" hidden>↑ Jump back up</button>
+<button id="backup" class="backup" type="button" hidden>↑ Jump back</button>
 <script>
 {
-const D = {"races": ["AUS", "CHN", "JPN", "MIA", "CAN", "MON", "BCN", "AUT", "GBR", "BEL", "HUN", "NED", "ITA", "MAD", "AZE", "BHR", "SGP", "USA", "MEX", "BRA", "LVS"], "raceNames": ["Australian Grand Prix", "Chinese Grand Prix", "Japanese Grand Prix", "Miami Grand Prix", "Canadian Grand Prix", "Monaco Grand Prix", "Barcelona Grand Prix", "Austrian Grand Prix", "British Grand Prix", "Belgian Grand Prix", "Hungarian Grand Prix", "Dutch Grand Prix", "Italian Grand Prix", "Spanish Grand Prix", "Azerbaijan Grand Prix", "Bahrain Grand Prix", "Singapore Grand Prix", "United States Grand Prix", "Mexico City Grand Prix", "São Paulo Grand Prix", "Las Vegas Grand Prix"], "next": ["Qatar Grand Prix", "Abu Dhabi Grand Prix"], "avg": [18.27, 34.73, 22.27, 31.64, 22.36, 11.09, 15.09, 17.09, 34.91, 22.18, 21.27, 20.82, 34.36, 12.45, 16.0, 29.73, 17.18, 19.82, 16.27, 24.82, 38.09], "teams": [{"name": "Alyssa", "drivers": ["Max Verstappen", "Sergio Perez"], "total": 712, "scores": [54, 34, 17, 71, 15, -3, 30, 26, 4, 9, 19, -5, 50, 20, 54, 66, 44, 27, 66, 71, 43], "cum": [54, 88, 105, 176, 191, 188, 218, 244, 248, 257, 276, 271, 321, 341, 395, 461, 505, 532, 598, 669, 712], "ranks": [1, 3, 4, 3, 3, 3, 3, 3, 5, 5, 5, 7, 5, 5, 4, 4, 3, 4, 3, 2, 2], "ds": [[50, 14, 13, 52, 26, -11, 22, 43, -3, 26, 39, -13, 37, 38, 43, 57, 53, 27, 49, 65, 60], [4, 20, 4, 19, -11, 8, 8, -17, 7, -17, -20, 8, 13, -18, 11, 9, -9, 0, 17, 6, -17]], "totals": [687, 25], "stats": [{"overtaking": 161, "fastestLap": 20, "dotd": 110, "q3Bonus": 121, "positionsGained": 36, "dnfDq": -65}, {"overtaking": 107, "fastestLap": 0, "dotd": 0, "q3Bonus": 0, "positionsGained": 48, "dnfDq": -130}], "color": "#3671C6", "summary": "The comeback of the year: 7th in August, 2nd now. Verstappen does nearly all the work; Pérez has added 25 points all season."}, {"name": "Nora", "drivers": ["Oscar Piastri", "Franco Colapinto"], "total": 495, "scores": [-8, 11, 47, 54, 37, 19, 28, 33, 46, 27, -8, 27, 49, 22, -18, 42, -22, -3, 8, 25, 79], "cum": [-8, 3, 50, 104, 141, 160, 188, 221, 267, 294, 286, 313, 362, 384, 366, 408, 386, 383, 391, 416, 495], "ranks": [10, 9, 6, 5, 5, 5, 4, 4, 3, 4, 4, 4, 4, 4, 5, 5, 6, 6, 6, 6, 6], "ds": [[-14, -7, 43, 41, 12, 19, 19, 23, 19, 19, -11, 21, 35, 9, 0, 29, 6, 15, 7, 17, 57], [6, 18, 4, 13, 25, 0, 9, 10, 27, 8, 3, 6, 14, 13, -18, 13, -28, -18, 1, 8, 22]], "totals": [359, 136], "stats": [{"overtaking": 144, "fastestLap": 0, "dotd": 10, "q3Bonus": 99, "positionsGained": -1, "dnfDq": -60}, {"overtaking": 125, "fastestLap": 0, "dotd": 0, "q3Bonus": 11, "positionsGained": 35, "dnfDq": -70}], "color": "#FF8000", "summary": "The most up-and-down team: −22 and 79 within six weeks. Piastri leads, and one more big weekend puts 5th in play."}, {"name": "Jay", "drivers": ["Lando Norris", "Valtteri Bottas"], "total": 344, "scores": [5, -7, 26, 58, 18, -37, 5, -6, 43, 41, 21, 39, 36, 24, -5, -4, 7, -1, 2, 16, 63], "cum": [5, -2, 24, 82, 100, 63, 68, 62, 105, 146, 167, 206, 242, 266, 261, 257, 264, 263, 265, 281, 344], "ranks": [6, 11, 10, 6, 7, 9, 9, 9, 8, 8, 8, 8, 8, 7, 7, 8, 8, 8, 8, 8, 8], "ds": [[21, -10, 24, 54, 6, -17, 23, 11, 38, 40, 37, 57, 32, 23, -11, 16, 18, 18, 18, 36, 46], [-16, 3, 2, 4, 12, -20, -18, -17, 5, 1, -16, -18, 4, 1, 6, -20, -11, -19, -16, -20, 17]], "totals": [480, -136], "stats": [{"overtaking": 109, "fastestLap": 30, "dotd": 10, "q3Bonus": 133, "positionsGained": 14, "dnfDq": -80}, {"overtaking": 65, "fastestLap": 0, "dotd": 0, "q3Bonus": 0, "positionsGained": 19, "dnfDq": -220}], "color": "#FF8000", "summary": "Norris keeps delivering, but Bottas is at −136. Still waiting for a weekend as the league's top scorer."}, {"name": "Margaret", "drivers": ["George Russell", "Esteban Ocon"], "total": 669, "scores": [48, 69, 36, 56, 12, 12, 36, 42, 63, -5, 27, 22, 43, 32, 57, 7, 29, 16, 13, 31, 23], "cum": [48, 117, 153, 209, 221, 233, 269, 311, 374, 369, 396, 418, 461, 493, 550, 557, 586, 602, 615, 646, 669], "ranks": [3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3], "ds": [[39, 45, 27, 42, 4, 0, 28, 35, 44, -11, 23, 32, 33, 27, 45, -5, 17, 9, 13, 31, 23], [9, 24, 9, 14, 8, 12, 8, 7, 19, 6, 4, -10, 10, 5, 12, 12, 12, 7, 0, 0, 0]], "totals": [501, 168], "stats": [{"overtaking": 125, "fastestLap": 20, "dotd": 0, "q3Bonus": 159, "positionsGained": -17, "dnfDq": -50}, {"overtaking": 138, "fastestLap": 0, "dotd": 0, "q3Bonus": 0, "positionsGained": 43, "dnfDq": -20}], "color": "#27F4D2", "summary": "Held 2nd from March to November. Russell is solid, but with Ocon dropped she's down to one scoring driver for the finale."}, {"name": "Cecelia", "drivers": ["Charles Leclerc", "Gabriel Bortoleto"], "total": 656, "scores": [42, 37, 34, 34, 32, -8, 7, 14, 70, 47, 41, 44, 2, 19, 28, 37, 14, 70, 31, 34, 27], "cum": [42, 79, 113, 147, 179, 171, 178, 192, 262, 309, 350, 394, 396, 415, 443, 480, 494, 564, 595, 629, 656], "ranks": [4, 4, 3, 4, 4, 4, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 4, 3, 4, 4, 4], "ds": [[29, 51, 31, 27, 27, -13, 0, 9, 54, 39, 31, 39, -12, 19, 20, 33, 43, 53, 20, 26, 13], [13, -14, 3, 7, 5, 5, 7, 5, 16, 8, 10, 5, 14, 0, 8, 4, -29, 17, 11, 8, 14]], "totals": [539, 117], "stats": [{"overtaking": 114, "fastestLap": 45, "dotd": 30, "q3Bonus": 136, "positionsGained": 4, "dnfDq": -40}, {"overtaking": 131, "fastestLap": 0, "dotd": 0, "q3Bonus": 8, "positionsGained": 24, "dnfDq": -60}], "color": "#E8002D", "summary": "Leclerc carries the team and Bortoleto chips in. Two 70-point weekends this year, and 3rd place is only 13 points away."}, {"name": "Timo", "drivers": ["Kimi Antonelli", "Oliver Bearman"], "total": 896, "scores": [52, 102, 36, 48, 72, 36, 3, 36, 36, 46, 31, 24, 97, 38, 34, 36, 51, 23, 9, 23, 63], "cum": [52, 154, 190, 238, 310, 346, 349, 385, 421, 467, 498, 522, 619, 657, 691, 727, 778, 801, 810, 833, 896], "ranks": [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "ds": [[32, 68, 50, 42, 62, 55, -4, 35, 23, 38, 28, 37, 93, 35, 28, 29, 33, 36, 24, 26, 43], [20, 34, -14, 6, 10, -19, 7, 1, 13, 8, 3, -13, 4, 3, 6, 7, 18, -13, -15, -3, 20]], "totals": [813, 83], "stats": [{"overtaking": 113, "fastestLap": 90, "dotd": 30, "q3Bonus": 169, "positionsGained": 9, "dnfDq": 0}, {"overtaking": 137, "fastestLap": 0, "dotd": 0, "q3Bonus": 4, "positionsGained": 29, "dnfDq": -110}], "color": "#27F4D2", "summary": "Top after every weekend since the second race. Antonelli has scored 91% of the points and hasn't lost one to a crash or breakdown all year."}, {"name": "Mary Beth", "drivers": ["Lewis Hamilton", "Lance Stroll"], "total": 418, "scores": [2, 34, 2, 37, 53, 7, 36, 10, 40, 3, 40, 13, 16, -35, -5, 43, 5, 35, 18, 9, 55], "cum": [2, 36, 38, 75, 128, 135, 171, 181, 221, 224, 264, 277, 293, 258, 253, 296, 301, 336, 354, 363, 418], "ranks": [7, 7, 9, 8, 6, 6, 6, 6, 6, 7, 7, 6, 7, 8, 8, 7, 7, 7, 7, 7, 7], "ds": [[25, 48, 19, 20, 42, 27, 56, 27, 33, 22, 25, 23, 26, -13, 15, 32, 33, 23, 38, 26, 33], [-23, -14, -17, 17, 11, -20, -20, -17, 7, -19, 15, -10, -10, -22, -20, 11, -28, 12, -20, -17, 22]], "totals": [580, -162], "stats": [{"overtaking": 136, "fastestLap": 25, "dotd": 20, "q3Bonus": 132, "positionsGained": 20, "dnfDq": -20}, {"overtaking": 100, "fastestLap": 0, "dotd": 0, "q3Bonus": 0, "positionsGained": 38, "dnfDq": -300}], "color": "#E8002D", "summary": "The strangest pairing: Hamilton has 580 points, while Stroll is at −162 after losing 300 to races he didn't finish."}, {"name": "Jane", "drivers": ["Isack Hadjar", "Liam Lawson"], "total": 542, "scores": [-3, 54, 15, -28, 29, 39, 31, 22, 45, 41, 28, 12, 25, 16, 29, 42, 26, 18, 46, 36, 19], "cum": [-3, 51, 66, 38, 67, 106, 137, 159, 204, 245, 273, 285, 310, 326, 355, 397, 423, 441, 487, 523, 542], "ranks": [9, 5, 5, 9, 9, 7, 7, 7, 7, 6, 6, 5, 6, 6, 6, 6, 5, 5, 5, 5, 5], "ds": [[-8, 19, 5, -16, 6, 23, 22, 15, 23, 38, 15, 0, 0, 0, 26, 25, 8, 13, 19, 25, 9], [5, 35, 10, -12, 23, 16, 9, 7, 22, 3, 13, 12, 25, 16, 3, 17, 18, 5, 27, 11, 10]], "totals": [267, 275], "stats": [{"overtaking": 121, "fastestLap": 0, "dotd": 0, "q3Bonus": 78, "positionsGained": 6, "dnfDq": -60}, {"overtaking": 115, "fastestLap": 10, "dotd": 0, "q3Bonus": 28, "positionsGained": 58, "dnfDq": -25}], "color": "#3671C6", "summary": "The league's most evenly matched pair, 8 points apart. When Hadjar got injured, Lawson stepped up to Red Bull and kept scoring."}, {"name": "David", "drivers": ["Carlos Sainz", "Alexander Albon"], "total": 141, "scores": [17, 21, 3, 39, 3, 6, -5, -10, -5, 13, 6, 9, 31, -14, -1, -6, 3, 10, 18, -4, 7], "cum": [17, 38, 41, 80, 83, 89, 84, 74, 69, 82, 88, 97, 128, 114, 113, 107, 110, 120, 138, 134, 141], "ranks": [5, 6, 8, 7, 8, 8, 8, 8, 9, 9, 10, 11, 10, 10, 11, 11, 11, 11, 11, 11, 11], "ds": [[9, 28, 4, 19, 11, -3, 11, -17, 8, 10, 2, 7, 14, -18, 15, 4, 13, 3, 7, -2, 27], [8, -7, -1, 20, -8, 9, -16, 7, -13, 3, 4, 2, 17, 4, -16, -10, -10, 7, 11, -2, -20]], "totals": [152, -11], "stats": [{"overtaking": 138, "fastestLap": 0, "dotd": 0, "q3Bonus": 2, "positionsGained": 46, "dnfDq": -45}, {"overtaking": 109, "fastestLap": 0, "dotd": 0, "q3Bonus": 1, "positionsGained": 24, "dnfDq": -150}], "color": "#64C4FF", "summary": "Was 8th in June and has scored just 57 since. Sainz has 152 for the season; Albon is below zero."}, {"name": "Charlie", "drivers": ["Arvid Lindblad", "Fernando Alonso"], "total": 176, "scores": [1, 0, 5, 16, -42, 36, -7, 13, 26, 10, 14, 31, 1, 9, 3, 45, 12, 13, -33, 20, 3], "cum": [1, 1, 6, 22, -20, 16, 9, 22, 48, 58, 72, 103, 104, 113, 116, 161, 173, 186, 153, 173, 176], "ranks": [8, 10, 11, 10, 11, 11, 11, 11, 11, 11, 11, 9, 11, 11, 10, 9, 10, 9, 10, 10, 10], "ds": [[15, 7, 1, -4, -16, 21, 10, 6, 18, 5, 4, 7, 11, 5, 17, 28, 1, 11, -14, 18, -11], [-14, -7, 4, 20, -26, 15, -17, 7, 8, 5, 10, 24, -10, 4, -14, 17, 11, 2, -19, 2, 14]], "totals": [140, 36], "stats": [{"overtaking": 115, "fastestLap": 0, "dotd": 0, "q3Bonus": 27, "positionsGained": 40, "dnfDq": -80}, {"overtaking": 128, "fastestLap": 0, "dotd": 0, "q3Bonus": 2, "positionsGained": 49, "dnfDq": -150}], "color": "#6692FF", "summary": "Ten weekends in last place, but out of it now. Lindblad scores most of the points; Alonso has lost 150 to unfinished races."}, {"name": "Sarah", "drivers": ["Pierre Gasly", "Nico Hulkenberg"], "total": 236, "scores": [-9, 27, 24, -37, 17, 15, 2, 8, 16, 12, 15, 13, 28, 6, 0, 19, 20, 10, 1, 12, 37], "cum": [-9, 18, 42, 5, 22, 37, 39, 47, 63, 75, 90, 103, 131, 137, 137, 156, 176, 186, 187, 199, 236], "ranks": [11, 8, 7, 11, 10, 10, 10, 10, 10, 10, 9, 10, 9, 9, 9, 10, 9, 10, 9, 9, 9], "ds": [[11, 20, 14, -8, 16, 12, 17, 3, 23, 8, 6, 8, 14, 4, -15, 0, 3, 3, -1, 8, 26], [-20, 7, 10, -29, 1, 3, -15, 5, -7, 4, 9, 5, 14, 2, 15, 19, 17, 7, 2, 4, 11]], "totals": [172, 64], "stats": [{"overtaking": 122, "fastestLap": 0, "dotd": 0, "q3Bonus": 35, "positionsGained": 3, "dnfDq": -40}, {"overtaking": 138, "fastestLap": 0, "dotd": 0, "q3Bonus": 10, "positionsGained": 12, "dnfDq": -110}], "color": "#0093CC", "summary": "Steady but quiet. Gasly has scored nearly three-quarters of the points, and no weekend has topped 40 yet."}], "constructors": {"Max Verstappen": "Red Bull", "Sergio Perez": "Cadillac", "Oscar Piastri": "McLaren", "Franco Colapinto": "Alpine", "Lando Norris": "McLaren", "Valtteri Bottas": "Cadillac", "George Russell": "Mercedes", "Esteban Ocon": "Haas (dropped)", "Charles Leclerc": "Ferrari", "Gabriel Bortoleto": "Audi", "Kimi Antonelli": "Mercedes", "Oliver Bearman": "Haas", "Lewis Hamilton": "Ferrari", "Lance Stroll": "Aston Martin", "Isack Hadjar": "Red Bull", "Liam Lawson": "Racing Bulls", "Carlos Sainz": "Williams", "Alexander Albon": "Williams", "Arvid Lindblad": "Racing Bulls", "Fernando Alonso": "Aston Martin", "Pierre Gasly": "Alpine", "Nico Hulkenberg": "Audi", "Haas F1 Team": "Haas"}, "asof": "27 Nov 2026 (after Las Vegas)", "updated": "Sat 28 Nov, after Qatar qualifying"};
+const D = {"races": ["AUS", "CHN", "JPN", "MIA", "CAN", "MON", "BCN", "AUT", "GBR", "BEL", "HUN", "NED", "ITA", "MAD", "AZE", "BHR", "SGP", "USA", "MEX", "BRA", "LVS", "QAT", "ABU"], "raceNames": ["Australian Grand Prix", "Chinese Grand Prix", "Japanese Grand Prix", "Miami Grand Prix", "Canadian Grand Prix", "Monaco Grand Prix", "Barcelona Grand Prix", "Austrian Grand Prix", "British Grand Prix", "Belgian Grand Prix", "Hungarian Grand Prix", "Dutch Grand Prix", "Italian Grand Prix", "Spanish Grand Prix", "Azerbaijan Grand Prix", "Bahrain Grand Prix (held at Sepang)", "Singapore Grand Prix", "United States Grand Prix", "Mexico City Grand Prix", "São Paulo Grand Prix", "Las Vegas Grand Prix", "Qatar Grand Prix", "Abu Dhabi Grand Prix"], "next": [], "avg": [18.27, 34.73, 22.27, 31.64, 22.36, 11.09, 15.09, 17.09, 34.91, 22.18, 21.27, 20.82, 34.36, 12.45, 16.0, 29.73, 17.18, 19.82, 16.27, 24.82, 38.09, 17.73, 20.18], "teams": [{"name": "Alyssa", "drivers": ["Max Verstappen", "Sergio Perez"], "total": 812, "scores": [54, 34, 17, 71, 15, -3, 30, 26, 4, 9, 19, -5, 50, 20, 54, 66, 44, 27, 66, 71, 43, 29, 71], "cum": [54, 88, 105, 176, 191, 188, 218, 244, 248, 257, 276, 271, 321, 341, 395, 461, 505, 532, 598, 669, 712, 741, 812], "ranks": [1, 3, 4, 3, 3, 3, 3, 3, 5, 5, 5, 7, 5, 5, 4, 4, 3, 4, 3, 2, 2, 2, 2], "ds": [[50, 14, 13, 52, 26, -11, 22, 43, -3, 26, 39, -13, 37, 38, 43, 57, 53, 27, 49, 65, 60, 22, 65], [4, 20, 4, 19, -11, 8, 8, -17, 7, -17, -20, 8, 13, -18, 11, 9, -9, 0, 17, 6, -17, 7, 6]], "totals": [774, 38], "stats": [{"overtaking": 174, "fastestLap": 30, "dotd": 120, "q3Bonus": 133, "positionsGained": 41, "dnfDq": -65}, {"overtaking": 113, "fastestLap": 0, "dotd": 0, "q3Bonus": 0, "positionsGained": 55, "dnfDq": -130}], "color": "#3671C6", "summary": "The comeback of the year: 7th in August, 2nd at the end, with the league's best score after the summer break. Verstappen did nearly all of it; Pérez added 38 all season."}, {"name": "Nora", "drivers": ["Oscar Piastri", "Franco Colapinto"], "total": 571, "scores": [-8, 11, 47, 54, 37, 19, 28, 33, 46, 27, -8, 27, 49, 22, -18, 42, -22, -3, 8, 25, 79, 40, 36], "cum": [-8, 3, 50, 104, 141, 160, 188, 221, 267, 294, 286, 313, 362, 384, 366, 408, 386, 383, 391, 416, 495, 535, 571], "ranks": [10, 9, 6, 5, 5, 5, 4, 4, 3, 4, 4, 4, 4, 4, 5, 5, 6, 6, 6, 6, 6, 6, 6], "ds": [[-14, -7, 43, 41, 12, 19, 19, 23, 19, 19, -11, 21, 35, 9, 0, 29, 6, 15, 7, 17, 57, 36, 28], [6, 18, 4, 13, 25, 0, 9, 10, 27, 8, 3, 6, 14, 13, -18, 13, -28, -18, 1, 8, 22, 4, 8]], "totals": [423, 148], "stats": [{"overtaking": 148, "fastestLap": 0, "dotd": 20, "q3Bonus": 112, "positionsGained": 3, "dnfDq": -60}, {"overtaking": 134, "fastestLap": 0, "dotd": 0, "q3Bonus": 11, "positionsGained": 38, "dnfDq": -70}], "color": "#FF8000", "summary": "The most up-and-down team, from −22 in Singapore to 79 in Las Vegas. Scored 155 in the last three weekends and missed 5th by 5."}, {"name": "Jay", "drivers": ["Lando Norris", "Valtteri Bottas"], "total": 372, "scores": [5, -7, 26, 58, 18, -37, 5, -6, 43, 41, 21, 39, 36, 24, -5, -4, 7, -1, 2, 16, 63, 25, 3], "cum": [5, -2, 24, 82, 100, 63, 68, 62, 105, 146, 167, 206, 242, 266, 261, 257, 264, 263, 265, 281, 344, 369, 372], "ranks": [6, 11, 10, 6, 7, 9, 9, 9, 8, 8, 8, 8, 8, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8], "ds": [[21, -10, 24, 54, 6, -17, 23, 11, 38, 40, 37, 57, 32, 23, -11, 16, 18, 18, 18, 36, 46, 20, 21], [-16, 3, 2, 4, 12, -20, -18, -17, 5, 1, -16, -18, 4, 1, 6, -20, -11, -19, -16, -20, 17, 5, -18]], "totals": [521, -149], "stats": [{"overtaking": 118, "fastestLap": 30, "dotd": 10, "q3Bonus": 145, "positionsGained": 14, "dnfDq": -80}, {"overtaking": 70, "fastestLap": 0, "dotd": 0, "q3Bonus": 0, "positionsGained": 21, "dnfDq": -240}], "color": "#FF8000", "summary": "Norris scored 521, more than Jay's whole total, because Bottas finished at −149. Never had the top score in a weekend."}, {"name": "Margaret", "drivers": ["George Russell", "Esteban Ocon"], "total": 721, "scores": [48, 69, 36, 56, 12, 12, 36, 42, 63, -5, 27, 22, 43, 32, 57, 7, 29, 16, 13, 31, 23, 30, 22], "cum": [48, 117, 153, 209, 221, 233, 269, 311, 374, 369, 396, 418, 461, 493, 550, 557, 586, 602, 615, 646, 669, 699, 721], "ranks": [3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3], "ds": [[39, 45, 27, 42, 4, 0, 28, 35, 44, -11, 23, 32, 33, 27, 45, -5, 17, 9, 13, 31, 23, 30, 22], [9, 24, 9, 14, 8, 12, 8, 7, 19, 6, 4, -10, 10, 5, 12, 12, 12, 7, 0, 0, 0, 0, 0]], "totals": [553, 168], "stats": [{"overtaking": 131, "fastestLap": 20, "dotd": 0, "q3Bonus": 177, "positionsGained": -19, "dnfDq": -50}, {"overtaking": 138, "fastestLap": 0, "dotd": 0, "q3Bonus": 0, "positionsGained": 43, "dnfDq": -20}], "color": "#27F4D2", "summary": "2nd for 18 straight weekends, then passed by Alyssa in Brazil. Russell kept her on the podium even after Ocon was dropped and his seat scored zero for the last five weekends."}, {"name": "Cecelia", "drivers": ["Charles Leclerc", "Gabriel Bortoleto"], "total": 676, "scores": [42, 37, 34, 34, 32, -8, 7, 14, 70, 47, 41, 44, 2, 19, 28, 37, 14, 70, 31, 34, 27, 22, -2], "cum": [42, 79, 113, 147, 179, 171, 178, 192, 262, 309, 350, 394, 396, 415, 443, 480, 494, 564, 595, 629, 656, 678, 676], "ranks": [4, 4, 3, 4, 4, 4, 5, 5, 4, 3, 3, 3, 3, 3, 3, 3, 4, 3, 4, 4, 4, 4, 4], "ds": [[29, 51, 31, 27, 27, -13, 0, 9, 54, 39, 31, 39, -12, 19, 20, 33, 43, 53, 20, 26, 13, 14, 11], [13, -14, 3, 7, 5, 5, 7, 5, 16, 8, 10, 5, 14, 0, 8, 4, -29, 17, 11, 8, 14, 8, -13]], "totals": [564, 112], "stats": [{"overtaking": 119, "fastestLap": 45, "dotd": 30, "q3Bonus": 143, "positionsGained": 5, "dnfDq": -40}, {"overtaking": 142, "fastestLap": 0, "dotd": 0, "q3Bonus": 8, "positionsGained": 27, "dnfDq": -80}], "color": "#E8002D", "summary": "Owned the summer with four top scores in a row, and finished 4th. Leclerc carried the team; Bortoleto's hydraulic failure in the finale ended any hope of 3rd."}, {"name": "Timo", "drivers": ["Kimi Antonelli", "Oliver Bearman"], "total": 983, "scores": [52, 102, 36, 48, 72, 36, 3, 36, 36, 46, 31, 24, 97, 38, 34, 36, 51, 23, 9, 23, 63, 47, 40], "cum": [52, 154, 190, 238, 310, 346, 349, 385, 421, 467, 498, 522, 619, 657, 691, 727, 778, 801, 810, 833, 896, 943, 983], "ranks": [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "ds": [[32, 68, 50, 42, 62, 55, -4, 35, 23, 38, 28, 37, 93, 35, 28, 29, 33, 36, 24, 26, 43, 47, 29], [20, 34, -14, 6, 10, -19, 7, 1, 13, 8, 3, -13, 4, 3, 6, 7, 18, -13, -15, -3, 20, 0, 11]], "totals": [889, 94], "stats": [{"overtaking": 121, "fastestLap": 100, "dotd": 30, "q3Bonus": 187, "positionsGained": 9, "dnfDq": 0}, {"overtaking": 143, "fastestLap": 0, "dotd": 0, "q3Bonus": 4, "positionsGained": 33, "dnfDq": -110}], "color": "#27F4D2", "summary": "Champion by 171, top after 22 of 23 weekends. Antonelli scored 90% of the points and won the real title, and Timo never had a weekend below zero."}, {"name": "Mary Beth", "drivers": ["Lewis Hamilton", "Lance Stroll"], "total": 440, "scores": [2, 34, 2, 37, 53, 7, 36, 10, 40, 3, 40, 13, 16, -35, -5, 43, 5, 35, 18, 9, 55, -4, 26], "cum": [2, 36, 38, 75, 128, 135, 171, 181, 221, 224, 264, 277, 293, 258, 253, 296, 301, 336, 354, 363, 418, 414, 440], "ranks": [7, 7, 9, 8, 6, 6, 6, 6, 6, 7, 7, 6, 7, 8, 8, 7, 7, 7, 7, 7, 7, 7, 7], "ds": [[25, 48, 19, 20, 42, 27, 56, 27, 33, 22, 25, 23, 26, -13, 15, 32, 33, 23, 38, 26, 33, 15, 19], [-23, -14, -17, 17, 11, -20, -20, -17, 7, -19, 15, -10, -10, -22, -20, 11, -28, 12, -20, -17, 22, -19, 7]], "totals": [614, -174], "stats": [{"overtaking": 144, "fastestLap": 25, "dotd": 20, "q3Bonus": 139, "positionsGained": 23, "dnfDq": -20}, {"overtaking": 106, "fastestLap": 0, "dotd": 0, "q3Bonus": 0, "positionsGained": 40, "dnfDq": -320}], "color": "#E8002D", "summary": "Hamilton was the league's third-best driver with 614, but Stroll's −174 cost her two places. With an empty second seat she'd have finished 5th."}, {"name": "Jane", "drivers": ["Isack Hadjar", "Liam Lawson"], "total": 576, "scores": [-3, 54, 15, -28, 29, 39, 31, 22, 45, 41, 28, 12, 25, 16, 29, 42, 26, 18, 46, 36, 19, 20, 14], "cum": [-3, 51, 66, 38, 67, 106, 137, 159, 204, 245, 273, 285, 310, 326, 355, 397, 423, 441, 487, 523, 542, 562, 576], "ranks": [9, 5, 5, 9, 9, 7, 7, 7, 7, 6, 6, 5, 6, 6, 6, 6, 5, 5, 5, 5, 5, 5, 5], "ds": [[-8, 19, 5, -16, 6, 23, 22, 15, 23, 38, 15, 0, 0, 0, 26, 25, 8, 13, 19, 25, 9, 14, 8], [5, 35, 10, -12, 23, 16, 9, 7, 22, 3, 13, 12, 25, 16, 3, 17, 18, 5, 27, 11, 10, 6, 6]], "totals": [289, 287], "stats": [{"overtaking": 129, "fastestLap": 0, "dotd": 0, "q3Bonus": 94, "positionsGained": -4, "dnfDq": -60}, {"overtaking": 125, "fastestLap": 10, "dotd": 0, "q3Bonus": 30, "positionsGained": 56, "dnfDq": -25}], "color": "#3671C6", "summary": "5th with the league's most balanced pair, Hadjar 289 and Lawson 287. Held off Nora by 5 points, the closest finish in the league."}, {"name": "David", "drivers": ["Carlos Sainz", "Alexander Albon"], "total": 159, "scores": [17, 21, 3, 39, 3, 6, -5, -10, -5, 13, 6, 9, 31, -14, -1, -6, 3, 10, 18, -4, 7, 8, 10], "cum": [17, 38, 41, 80, 83, 89, 84, 74, 69, 82, 88, 97, 128, 114, 113, 107, 110, 120, 138, 134, 141, 149, 159], "ranks": [5, 6, 8, 7, 8, 8, 8, 8, 9, 9, 10, 11, 10, 10, 11, 11, 11, 11, 11, 11, 11, 10, 10], "ds": [[9, 28, 4, 19, 11, -3, 11, -17, 8, 10, 2, 7, 14, -18, 15, 4, 13, 3, 7, -2, 27, 4, 6], [8, -7, -1, 20, -8, 9, -16, 7, -13, 3, 4, 2, 17, 4, -16, -10, -10, 7, 11, -2, -20, 4, 4]], "totals": [162, -3], "stats": [{"overtaking": 146, "fastestLap": 0, "dotd": 0, "q3Bonus": 2, "positionsGained": 48, "dnfDq": -45}, {"overtaking": 117, "fastestLap": 0, "dotd": 0, "q3Bonus": 1, "positionsGained": 24, "dnfDq": -150}], "color": "#64C4FF", "summary": "5th after the first race, 8th in June, 10th at the end. Sainz scored all the points; Albon finished just below zero."}, {"name": "Charlie", "drivers": ["Arvid Lindblad", "Fernando Alonso"], "total": 139, "scores": [1, 0, 5, 16, -42, 36, -7, 13, 26, 10, 14, 31, 1, 9, 3, 45, 12, 13, -33, 20, 3, -28, -9], "cum": [1, 1, 6, 22, -20, 16, 9, 22, 48, 58, 72, 103, 104, 113, 116, 161, 173, 186, 153, 173, 176, 148, 139], "ranks": [8, 10, 11, 10, 11, 11, 11, 11, 11, 11, 11, 9, 11, 11, 10, 9, 10, 9, 10, 10, 10, 11, 11], "ds": [[15, 7, 1, -4, -16, 21, 10, 6, 18, 5, 4, 7, 11, 5, 17, 28, 1, 11, -14, 18, -11, -12, -18], [-14, -7, 4, 20, -26, 15, -17, 7, 8, 5, 10, 24, -10, 4, -14, 17, 11, 2, -19, 2, 14, -16, 9]], "totals": [110, 29], "stats": [{"overtaking": 120, "fastestLap": 0, "dotd": 0, "q3Bonus": 32, "positionsGained": 40, "dnfDq": -120}, {"overtaking": 138, "fastestLap": 0, "dotd": 0, "q3Bonus": 2, "positionsGained": 52, "dnfDq": -170}], "color": "#6692FF", "summary": "Last, with 12 weekends at the bottom. Lindblad scored most of the points, and his two drivers lost 290 to races they didn't finish."}, {"name": "Sarah", "drivers": ["Pierre Gasly", "Nico Hulkenberg"], "total": 253, "scores": [-9, 27, 24, -37, 17, 15, 2, 8, 16, 12, 15, 13, 28, 6, 0, 19, 20, 10, 1, 12, 37, 6, 11], "cum": [-9, 18, 42, 5, 22, 37, 39, 47, 63, 75, 90, 103, 131, 137, 137, 156, 176, 186, 187, 199, 236, 242, 253], "ranks": [11, 8, 7, 11, 10, 10, 10, 10, 10, 10, 9, 10, 9, 9, 9, 10, 9, 10, 9, 9, 9, 9, 9], "ds": [[11, 20, 14, -8, 16, 12, 17, 3, 23, 8, 6, 8, 14, 4, -15, 0, 3, 3, -1, 8, 26, 0, 7], [-20, 7, 10, -29, 1, 3, -15, 5, -7, 4, 9, 5, 14, 2, 15, 19, 17, 7, 2, 4, 11, 6, 4]], "totals": [179, 74], "stats": [{"overtaking": 127, "fastestLap": 0, "dotd": 0, "q3Bonus": 35, "positionsGained": 3, "dnfDq": -40}, {"overtaking": 145, "fastestLap": 0, "dotd": 0, "q3Bonus": 10, "positionsGained": 15, "dnfDq": -110}], "color": "#0093CC", "summary": "Steady but quiet, and well clear of the bottom two. Gasly scored about 70% of the points; her best weekend was 37 in Las Vegas."}], "constructors": {"Max Verstappen": "Red Bull", "Sergio Perez": "Cadillac", "Oscar Piastri": "McLaren", "Franco Colapinto": "Alpine", "Lando Norris": "McLaren", "Valtteri Bottas": "Cadillac", "George Russell": "Mercedes", "Esteban Ocon": "Haas (dropped)", "Charles Leclerc": "Ferrari", "Gabriel Bortoleto": "Audi", "Kimi Antonelli": "Mercedes", "Oliver Bearman": "Haas", "Lewis Hamilton": "Ferrari", "Lance Stroll": "Aston Martin", "Isack Hadjar": "Red Bull", "Liam Lawson": "Racing Bulls", "Carlos Sainz": "Williams", "Alexander Albon": "Williams", "Arvid Lindblad": "Racing Bulls", "Fernando Alonso": "Aston Martin", "Pierre Gasly": "Alpine", "Nico Hulkenberg": "Audi", "Haas F1 Team": "Haas"}, "asof": "6 Dec 2026 (final)", "updated": "Sun 6 Dec, after the finale"};
 const $ = s => document.querySelector(s);
 const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const R = D.races, N = R.length;
 const fmt = v => (v < 0 ? '−' : '') + Math.abs(v);
-const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '±') + Math.abs(v);
 const teams = D.teams.slice().sort((a, b) => b.total - a.total);
-teams.forEach((t, i) => { t.rank = i + 1; t.slug = 'team-' + t.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'); });
+teams.forEach((t, i) => { t.rank = i + 1; });
 const byName = Object.fromEntries(teams.map(t => [t.name, t]));
+const ordn = n => n + (['th', 'st', 'nd', 'rd'][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || 'th');
 
-$('#meta').innerHTML = `F1 Fantasy 2026 · <b>Updated ${esc(D.updated)}</b> · ${N} of ${N + D.next.length} race weekends done`;
+/* ── podium + rest ── */
+{
+  const [p1, p2, p3] = teams, h = { 1: 150, 2: 110, 3: 80 }, cols = { 1: '#f2c94c', 2: '#d6d6de', 3: '#d99a62' };
+  const pd = (t, r) => `<div class="pd"><div class="nm">${esc(t.name)}</div><div class="pt">${t.total} pts</div><div class="blk" style="height:${h[r]}px;background:${cols[r]}">${r}</div><div class="dr">${esc(t.drivers[0].split(' ').pop())} · ${esc(t.drivers[1].split(' ').pop())}</div></div>`;
+  $('#podium').innerHTML = pd(p2, 2) + pd(p1, 1) + pd(p3, 3);
+  $('#rest').innerHTML = teams.slice(3).map(t => `<li><b>${esc(t.name)}</b><span>${t.total}</span></li>`).join('');
+}
+
+/* ── bump chart with key moments ── */
+const HL = { Timo: 'var(--ink)', Alyssa: 'var(--s1)', Margaret: 'var(--s5)', Cecelia: 'var(--s2)', Jane: 'var(--s3)', Nora: 'var(--s4)' };
+const MOMENTS = [
+  ['CHN', 'Timo', 'China', "Antonelli's first win. Timo scores 102, the best weekend anyone had all year, and takes the lead for good."],
+  ['GBR', 'Cecelia', 'Silverstone', 'Leclerc wins, and Cecelia starts four weekends in a row with the top score.'],
+  ['NED', 'Alyssa', 'Zandvoort', 'Verstappen crashes on lap one of his home race. Alyssa drops to 7th, her low point.'],
+  ['MEX', 'Timo', 'Mexico City', 'Antonelli is crowned real F1 champion at 20, with four races still to go.'],
+  ['BRA', 'Alyssa', 'São Paulo', 'Alyssa passes Margaret for 2nd and never looks back.'],
+  ['ABU', 'Jane', 'Abu Dhabi', 'Jane holds off Nora for 5th by 5 points, the closest finish in the league.']
+];
+$('#moments').innerHTML = MOMENTS.map(m => `<li><span><b>${esc(m[2])}</b>${esc(m[3])}</span></li>`).join('');
+function drawBump() {
+  const svg = $('#bump'), W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
+  const small = W < 560, m = { l: 26, r: small ? 74 : 92, t: 18, b: 26 };
+  const x = i => m.l + (W - m.l - m.r) * i / (N - 1), y = r => m.t + (H - m.t - m.b) * (r - 1) / 10;
+  let g = '<g class="grid">';
+  for (let r = 1; r <= 11; r++) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(r)}" y2="${y(r)}"/><text x="${m.l - 8}" y="${y(r) + 4}" text-anchor="end">${r}</text>`;
+  R.forEach((c, i) => { if (!small || i % 2 === 0 || i === N - 1) g += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${small ? '' : c}</text>`; });
+  if (small) [0, 11, 22].forEach(i => { g += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${R[i]}</text>`; });
+  g += '</g>';
+  const path = t => t.ranks.map((r, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(r).toFixed(1)).join('');
+  const order = teams.slice().sort((a, b) => (HL[a.name] ? 1 : 0) - (HL[b.name] ? 1 : 0));
+  order.forEach(t => { g += `<path class="ln${HL[t.name] ? ' on' : ''}" d="${path(t)}"${HL[t.name] ? ` style="stroke:${HL[t.name]}"` : ''}/>`; });
+  const endMk = new Set(MOMENTS.filter(mm => mm[0] === R[N - 1]).map(mm => mm[1]));
+  teams.forEach(t => { g += `<text class="lab${HL[t.name] ? ' on' : ''}" x="${x(N - 1) + (endMk.has(t.name) ? 18 : 10)}" y="${y(t.ranks[N - 1]) + 4}"${HL[t.name] ? ` style="fill:${HL[t.name]}"` : ''}>${esc(t.name)}</text>`; });
+  MOMENTS.forEach((mm, k) => { const i = R.indexOf(mm[0]), t = byName[mm[1]]; g += `<g class="mk"><circle cx="${x(i)}" cy="${y(t.ranks[i])}" r="12"/><text x="${x(i)}" y="${y(t.ranks[i]) + 4.5}">${k + 1}</text></g>`; });
+  svg.innerHTML = `<g class="bump">${g}</g>`;
+}
+new ResizeObserver(drawBump).observe($('#bump'));
+
+/* ── small charts ── */
+function lineChart(el, vals, labels, colPos, colNeg, opts = {}) {
+  const W = 600, H = 230, m = { l: 46, r: 14, t: 16, b: 30 };
+  const lo = Math.min(0, ...vals), hi = Math.max(0, ...vals);
+  const x = i => m.l + (W - m.l - m.r) * i / (vals.length - 1), y = v => m.t + (H - m.t - m.b) * (hi - v) / (hi - lo);
+  let g = '';
+  (opts.ticks || []).forEach(v => { g += `<line class="gl" x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l - 8}" y="${y(v) + 5}" text-anchor="end">${fmt(v)}</text>`; });
+  g += `<line class="zl" x1="${m.l}" x2="${W - m.r}" y1="${y(0)}" y2="${y(0)}"/>`;
+  (opts.xl || []).forEach(i => { g += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${labels[i]}</text>`; });
+  if (opts.bars) {
+    const bw = (W - m.l - m.r) / vals.length * .62;
+    vals.forEach((v, i) => { const xx = m.l + (W - m.l - m.r) * (i + .5) / vals.length; g += `<rect x="${xx - bw / 2}" y="${Math.min(y(v), y(0))}" width="${bw}" height="${Math.abs(y(v) - y(0))}" rx="4" fill="${v >= 0 ? colPos : colNeg}"/><text x="${xx}" y="${y(v) - 8}" text-anchor="middle" style="fill:var(--ink);font-weight:700">${v}</text><text x="${xx}" y="${H - 6}" text-anchor="middle">${labels[i]}</text>`; });
+  } else {
+    const pts = vals.map((v, i) => [x(i), y(v)]);
+    const area = c => `M${pts[0][0]} ${y(0)}` + pts.map(p => `L${p[0]} ${p[1]}`).join('') + `L${pts[pts.length - 1][0]} ${y(0)}Z`;
+    g += `<clipPath id="cp"><rect x="0" y="0" width="${W}" height="${y(0)}"/></clipPath><clipPath id="cn"><rect x="0" y="${y(0)}" width="${W}" height="${H}"/></clipPath>`;
+    g += `<path d="${area()}" fill="${colPos}" opacity=".25" clip-path="url(#cp)"/><path d="${area()}" fill="${colNeg}" opacity=".25" clip-path="url(#cn)"/>`;
+    g += `<path d="${pts.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + p[1]).join('')}" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>`;
+    (opts.notes || []).forEach(([i, txt, dy, an]) => { g += `<circle cx="${x(i)}" cy="${y(vals[i])}" r="5" fill="var(--ink)"/><text x="${x(i) + (an ? 4 : 0)}" y="${y(vals[i]) + dy}" text-anchor="${an || 'middle'}" style="fill:var(--ink);font-weight:700">${txt}</text>`; });
+  }
+  el.innerHTML = `<g class="ch">${g}</g>`;
+}
+{
+  const A = byName.Alyssa.cum, M = byName.Margaret.cum, d = A.map((v, i) => v - M[i]);
+  const iMin = d.indexOf(Math.min(...d));
+  lineChart($('#derbyChart'), d, R, 'var(--s1)', 'var(--s5)', { ticks: [-150, -100, -50, 50], xl: [0, 19, 22],
+    notes: [[iMin, `Margaret +${-d[iMin]}`, 26], [N - 1, `Alyssa +${d[N - 1]}`, -14, 'end']] });
+  const J = byName.Jane.cum, No = byName.Nora.cum, k = N - 6, g = J.map((v, i) => v - No[i]).slice(k);
+  lineChart($('#fiveChart'), g, R.slice(k), 'var(--s3)', 'var(--s4)', { bars: true });
+}
+/* Cecelia's streak */
+{
+  const c = byName.Cecelia, i0 = R.indexOf('GBR');
+  $('#streak').innerHTML = [0, 1, 2, 3].map(k => `<div><b>${c.scores[i0 + k]}</b><small>${R[i0 + k]}</small></div>`).join('') + '<p>Top score of the weekend, four times running</p>';
+}
+/* anchors bars */
+{
+  const rows = [['Lewis Hamilton', 'Mary Beth'], ['Lance Stroll', 'Mary Beth'], ['Lando Norris', 'Jay'], ['Valtteri Bottas', 'Jay']].map(([d, o]) => { const t = byName[o], j = t.drivers.indexOf(d); return { d, o, v: t.totals[j] }; });
+  const mx = Math.max(...rows.map(r => r.v)), mn = Math.abs(Math.min(...rows.map(r => r.v)));
+  $('#anchorBars').innerHTML = rows.map(r => `<div class="r"><span class="who">${esc(r.d.split(' ').pop())}<small>${esc(r.o)}</small></span><span class="trk" style="grid-template-columns:${mn}fr ${mx}fr"><span class="n">${r.v < 0 ? `<i style="width:${(-r.v / mn * 100).toFixed(1)}%"></i>` : ''}</span><span class="p">${r.v > 0 ? `<i style="width:${(r.v / mx * 100).toFixed(1)}%"></i>` : ''}</span></span><b>${fmt(r.v)}</b></div>`).join('');
+}
+/* basement strip */
+{
+  const SC = { Charlie: 'var(--s2)', David: 'var(--s1)', Sarah: 'var(--s3)', Jay: 'var(--s5)' };
+  const last = R.map((_, i) => teams.find(t => t.ranks[i] === 11).name);
+  $('#strip').innerHTML = last.map((n, i) => `<div style="background:${SC[n] || 'var(--mutel)'}" title="After ${esc(D.raceNames[i])}: ${esc(n)} last">${esc(n[0])}</div>`).join('') + R.map(r => `<span>${r}</span>`).join('');
+  const cnt = n => last.filter(x => x === n).length;
+  $('#stripKey').innerHTML = Object.keys(SC).map(n => `<span><i style="background:${SC[n]}"></i>${n} · ${cnt(n)}</span>`).join('');
+}
+/* real top 10 */
+$('#realTop').innerHTML = [['Antonelli', 'Timo', 442], ['Verstappen', 'Alyssa', 341], ['Russell', 'Margaret', 294], ['Norris', 'Jay', 284], ['Hamilton', 'Mary Beth', 283], ['Leclerc', 'Cecelia', 262], ['Piastri', 'Nora', 200], ['Hadjar', 'Jane', 130], ['Lawson', 'Jane', 91], ['Gasly', 'Sarah', 54]]
+  .map((r, i) => `<li><span class="p">${i + 1}</span><span>${r[0]} <small>${r[1]}</small></span><span class="n">${r[2]}</span></li>`).join('');
+
+/* ── heat sheet ── */
+function heat(v) { const p = Math.round(Math.min(Math.abs(v) / 80, 1) * 100); return { bg: `color-mix(in oklab, ${v >= 0 ? 'var(--pos)' : 'var(--neg)'} ${p}%, var(--mid))`, inv: p > 55 }; }
+{
+  let h = `<thead><tr><th class="nm">Team</th>${R.map((r, i) => `<th title="${esc(D.raceNames[i])}">${esc(r)}</th>`).join('')}<th>Total</th></tr></thead><tbody>`;
+  teams.forEach(t => {
+    h += `<tr><td class="nm">${esc(t.name)}</td>` + t.scores.map((v, i) => { const c = heat(v); return `<td class="c${c.inv ? ' inv' : ''}" style="background:${c.bg}" title="${esc(t.name)} · ${esc(D.raceNames[i])}: ${fmt(v)} (${esc(t.drivers[0])} ${fmt(t.ds[0][i])}, ${esc(t.drivers[1])} ${fmt(t.ds[1][i])})">${fmt(v)}</td>`; }).join('') + `<td class="num" style="font-weight:700;padding:0 6px">${t.total}</td></tr>`;
+  });
+  h += `<tr class="avg"><td class="nm">League avg</td>` + D.avg.map((v, i) => { const c = heat(v); return `<td class="c${c.inv ? ' inv' : ''}" style="background:${c.bg}" title="${esc(D.raceNames[i])}: league average ${v}">${Math.round(v)}</td>`; }).join('') + '<td></td></tr></tbody>';
+  $('#heat').innerHTML = h;
+  $('#codes').innerHTML = '<b>Race codes:</b> ' + R.map((r, i) => `${esc(r)} ${esc(D.raceNames[i].replace(' Grand Prix', ''))}`).join(' · ');
+}
+/* ── drivers table ── */
+const drivers = teams.flatMap(t => t.drivers.map((d, j) => ({ d, owner: t.name, team: D.constructors[d] || '', pts: t.totals[j], best: Math.max(...t.ds[j]), bestAt: R[t.ds[j].indexOf(Math.max(...t.ds[j]))], dnf: t.stats[j].dnfDq })));
+const maxP = Math.max(...drivers.map(r => r.pts)), minP = Math.min(...drivers.map(r => r.pts));
+const barHTML = v => `<div class="bar" aria-hidden="true"><div>${v < 0 ? `<span class="n" style="width:${(v / minP * 100).toFixed(1)}%"></span>` : ''}</div><div>${v > 0 ? `<span class="p" style="width:${(v / maxP * 100).toFixed(1)}%"></span>` : ''}</div></div>`;
+let sortKey = 'pts';
+const COLS = [['d', 'Driver'], ['team', 'F1 team'], ['owner', 'Drafted by'], ['pts', 'Points'], ['bar', ''], ['best', 'Best weekend'], ['dnf', 'Lost to DNFs']];
+function drawTable() {
+  const rows = drivers.slice().sort((a, b) => sortKey === 'dnf' ? a.dnf - b.dnf : typeof a[sortKey] === 'string' ? a[sortKey].localeCompare(b[sortKey]) : b[sortKey] - a[sortKey]);
+  $('#dt').innerHTML = `<thead><tr>${COLS.map(([k, l]) => `<th class="${['pts', 'best', 'dnf'].includes(k) ? 'num' : ''}">${k === 'bar' ? '' : `<button type="button" data-k="${k}"${k === sortKey ? ' aria-sort="descending"' : ''}>${l}</button>`}</th>`).join('')}</tr></thead><tbody>` +
+    rows.map(r => `<tr><td><b>${esc(r.d)}</b></td><td>${esc(r.team)}</td><td>${esc(r.owner)}</td><td class="num"><b>${fmt(r.pts)}</b></td><td>${barHTML(r.pts)}</td><td class="num">${fmt(r.best)} · ${esc(r.bestAt)}</td><td class="num">${fmt(r.dnf)}</td></tr>`).join('') + '</tbody>';
+}
+$('#dt').addEventListener('click', e => { const b = e.target.closest('button[data-k]'); if (b) { sortKey = b.dataset.k; drawTable(); } });
+drawTable();
 
 /* ── glossary popovers ── */
 const GLOSS = {
   practice: ['Practice', 'Warm-up sessions on Friday (and Saturday morning), called FP1, FP2 and FP3. They score no fantasy points, but show who is fast.'],
   qualifying: ['Qualifying', "Saturday's timed-lap shootout that sets the starting order for the race. Drivers earn fantasy points for where they qualify."],
   pole: ['Pole position', 'Starting the race in first place, at the front of the grid, after being fastest in qualifying.'],
-  sprint: ['Sprint', 'A short extra race on Saturday, held at six weekends this year. More races means more fantasy points to win. Qatar and Abu Dhabi have none.'],
+  sprint: ['Sprint', 'A short extra race on Saturday, held at six weekends this year. More races means more fantasy points to win.'],
   dnf: ['DNF', "Did Not Finish: the driver crashed, broke down or retired before the end. In F1 Fantasy that usually costs about 20 points. DQ (disqualified) is treated the same way."],
   grid: ['Grid penalty', 'A punishment that moves a driver further back in the starting order than where he qualified. A five-place penalty turns 5th into 10th.'],
   engine: ['Engine penalty', 'Each driver may use only a limited number of engine parts per season. Using more brings a grid penalty, so the driver starts further back.'],
@@ -389,7 +451,8 @@ const GLOSS = {
   places: ['Places gained', 'Drivers earn fantasy points for each place they make up between their starting position and where they finish, and lose points for places dropped.'],
   example: ['Info box', "Yep, that's how info boxes work. Tap the ? next to any unfamiliar word to see one."],
   vsc: ['Virtual Safety Car', 'A slow-down period after an incident: every driver must lap at a set slower speed, with no overtaking. Drivers who happen to pit during one lose much less time than usual.'],
-  codes: ['Race codes', 'Each race weekend is shown by a three-letter code. The last five: SGP Singapore, USA Austin, MEX Mexico City, BRA São Paulo, LVS Las Vegas. The full list is under the position chart.'],
+  codes: ['Race codes', 'Each race weekend is shown by a three-letter code, such as CHN for China or ABU for Abu Dhabi. The full list is under the position chart.'],
+  sepang: ['Why BHR?', 'The October race was run under the Bahrain Grand Prix name but held at the Sepang circuit in Malaysia, so the fantasy game lists it as BHR.'],
   median: ['Median', "The middle score: half of a team's weekends were better, half worse. It shows a typical weekend better than an average, which a few wild results can skew."]
 };
 const qpop = document.createElement('div');
@@ -416,45 +479,6 @@ const openGuide = () => { if (location.hash === '#basics') $('#guide').open = tr
 window.addEventListener('hashchange', openGuide); openGuide();
 document.querySelector('nav a[href="#basics"]').addEventListener('click', () => { $('#guide').open = true; });
 
-/* ── session times in the viewer's zone ── */
-for (const t of document.querySelectorAll('time[data-iso]')) {
-  try { t.textContent = new Date(t.dataset.iso).toLocaleString(undefined, { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }); } catch (e) {}
-}
-
-/* ── gap board ── */
-{
-  const pairs = teams.slice(1).map((b, k) => {
-    const a = teams[k], gap = a.total - b.total, d = b.scores.map((v, i) => v - a.scores[i]);
-    const two = d.slice(1).map((v, i) => v + d[i]);
-    return { a, b, gap, best1: Math.max(...d), best2: Math.max(...two), n1: d.filter(x => x > gap).length, n2: two.filter(x => x > gap).length };
-  });
-  const top = Math.max(...pairs.map(p => Math.max(p.gap, p.best2))) * 1.04;
-  const pct = v => (Math.max(0, v) / top * 100).toFixed(1);
-  const live = pairs.filter(p => p.n1 || p.n2).length;
-  $('#gapsHead').textContent = `${live} of the ${pairs.length} gaps have been beaten before`;
-  const times = n => n === 1 ? 'once' : n === 2 ? 'twice' : n + ' times';
-  const ord = n => n + (['th', 'st', 'nd', 'rd'][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || 'th');
-  $('#gapRows').innerHTML = pairs.map(p => {
-    const B = esc(p.b.name), A = esc(p.a.name);
-    const v = p.n1 ? ['live', 'Very possible', `${B} has outscored ${A} by more than ${p.gap} in a single weekend ${times(p.n1)} this season (best: by ${p.best1}). <b>${p.n1 >= 4 ? `That happens a lot, so ${B} could well catch ${A}.` : p.n1 > 1 ? `So ${B} could catch ${A} with one good weekend.` : `It's only happened once, but ${B} can't be ruled out.`}</b>`]
-      : p.n2 ? ['reach', 'In reach', `${B} has never beaten ${A} by ${p.gap} in one weekend, but has done it over two weekends in a row ${times(p.n2)} (best: by ${p.best2}). <b>So ${B} needs both races to go well.</b>`]
-      : ['long', 'Long shot', (p.best2 > p.best1 ? `${B}'s best against ${A} is by ${p.best1} in one weekend and by ${p.best2} over two in a row, short of the ${p.gap + 1} needed to pass. <b>${p.gap + 1 - Math.max(p.best1, p.best2) <= 15 ? `So ${A} is probably safe, but it's not impossible.` : `So ${A} is all but safe.`}</b>` : `${B}'s best against ${A} is by ${p.best1} in a single weekend, short of the ${p.gap + 1} needed to pass. <b>${p.gap + 1 - Math.max(p.best1, p.best2) <= 15 ? `So ${A} is probably safe, but it's not impossible.` : `So ${A} is all but safe.`}</b>`)];
-    return `<div class="grow"><div class="nm"><b>${B}</b> chasing ${A}<small>for ${ord(p.a.rank)} place · ${p.gap} points behind</small></div>
-      <div class="track" title="Best one weekend +${p.best1}, best two weekends +${p.best2}, gap ${p.gap}"><span class="b2" style="width:${pct(p.best2)}%"></span><span class="b1" style="width:${pct(p.best1)}%"></span><span class="gm" style="left:${pct(p.gap)}%"></span></div>
-      <div class="gtag ${v[0]}"><i>●</i>${v[1]}</div><div class="why">${v[2]}</div></div>`;
-  }).join('');
-}
-
-/* ── timing tower ── */
-const JUNE = R.indexOf('BCN'); /* last update the league saw: 15 June, after Barcelona */
-$('#tower').innerHTML = teams.map((t, i) => {
-  const gap = i === 0 ? 'Leader' : '+' + (teams[i - 1].total - t.total);
-  const mv = t.ranks[JUNE] - t.ranks[N - 1];
-  const mvTxt = mv > 0 ? `<span class="up" aria-label="up ${mv}">▲${mv}</span>` : mv < 0 ? `<span class="dn" aria-label="down ${-mv}">▼${-mv}</span>` : '<span class="flat" aria-label="no change">–</span>';
-  return `<a class="trow" role="row" style="--i:${i}" href="#${t.slug}"><span class="pos">${t.rank}</span><span class="stripe" style="background:${esc(t.color)}"></span><span class="who"><b>${esc(t.name)}</b><small>${esc(t.drivers[0])} · ${esc(t.drivers[1])}</small></span><span class="num pts">${t.total}</span><span class="num int">${gap}</span><span class="num last">${t.scores.slice(JUNE + 1).reduce((a, b) => a + b, 0)}</span><span class="num">${mvTxt}</span></a>`;
-}).join('');
-
-
 /* ── jump back after in-page navigation ── */
 {
   const bk = $('#backup'); let backY = 0, t1 = null, t2 = null;
@@ -467,147 +491,6 @@ $('#tower').innerHTML = teams.map((t, i) => {
   });
   bk.addEventListener('click', () => { clearTimeout(t1); window.scrollTo({ top: backY, behavior: 'smooth' }); hide(); });
 }
-/* ── shared tooltip ── */
-function showTip(fig, html, px, py) {
-  const t = fig.querySelector('.tip'); t.innerHTML = html; t.hidden = false;
-  const w = fig.clientWidth;
-  t.style.left = Math.max(0, Math.min(px + 14, w - t.offsetWidth - 4)) + 'px';
-  t.style.top = Math.max(0, py - t.offsetHeight - 10) + 'px';
-}
-const hideTip = fig => { fig.querySelector('.tip').hidden = true; };
-const local = (e, el) => { const r = el.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
-
-/* ── position chart (bump) ── */
-const SLOT = ['var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)', 'var(--s5)'];
-const slots = ['Alyssa', 'Margaret', 'Cecelia', 'Charlie', 'David'];
-let queue = slots.slice();
-const colOf = n => { const i = slots.indexOf(n); return i < 0 ? null : SLOT[i]; };
-function toggle(n) {
-  const i = slots.indexOf(n);
-  if (i >= 0) { slots[i] = null; queue = queue.filter(q => q !== n); }
-  else {
-    let j = slots.indexOf(null);
-    if (j < 0) { const old = queue.shift(); j = slots.indexOf(old); }
-    slots[j] = n; queue.push(n);
-  }
-  drawChips(); drawBump();
-}
-function drawChips() {
-  $('#chips').innerHTML = teams.map(t => {
-    const c = colOf(t.name);
-    return `<button class="chip" type="button" data-n="${esc(t.name)}" aria-pressed="${!!c}"><i style="${c ? 'background:' + c : ''}"></i>${esc(t.name)}</button>`;
-  }).join('');
-}
-$('#chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) toggle(b.dataset.n); });
-let BG = null;
-function drawBump() {
-  const s = $('#bump'), W = s.clientWidth, H = s.clientHeight; if (!W) return;
-  const small = W < 520, m = { l: 28, r: small ? 78 : 96, t: 14, b: 30 };
-  const step = (W - m.l - m.r) / (N - 1), row = (H - m.t - m.b) / 10;
-  const x = i => m.l + i * step, y = r => m.t + (r - 1) * row;
-  BG = { m, step, row, x, y };
-  let g = '';
-  for (let r = 1; r <= 11; r++) g += `<line class="gl" x1="${m.l}" x2="${W - m.r}" y1="${y(r)}" y2="${y(r)}"/><text class="ax" x="${m.l - 10}" y="${y(r) + 4}" text-anchor="end">${r}</text>`;
-  R.forEach((r, i) => { if (!small || i % 4 === 0 || i === N - 1) g += `<text class="ax" x="${x(i)}" y="${H - 8}" text-anchor="middle">${r}</text>`; });
-  const path = t => t.ranks.map((r, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(r).toFixed(1)).join('');
-  teams.filter(t => !colOf(t.name)).forEach(t => { g += `<path class="ln mute" d="${path(t)}"/>`; });
-  teams.filter(t => colOf(t.name)).forEach(t => { g += `<path class="ln" style="stroke:${colOf(t.name)}" d="${path(t)}"/><circle class="ring" r="5" cx="${x(N - 1)}" cy="${y(t.ranks[N - 1])}" style="fill:${colOf(t.name)}"/>`; });
-  teams.forEach(t => { g += `<text class="lab${colOf(t.name) ? ' on' : ''}" x="${x(N - 1) + 11}" y="${y(t.ranks[N - 1]) + 4}">${esc(t.name)}</text>`; });
-  g += `<line id="bx" class="cross" x1="-9" x2="-9" y1="${m.t}" y2="${H - m.b}"/>`;
-  s.innerHTML = g;
-}
-const bumpFig = $('#bumpFig');
-bumpFig.addEventListener('pointermove', e => {
-  if (!BG) return;
-  const [px, py] = local(e, bumpFig);
-  const i = Math.max(0, Math.min(N - 1, Math.round((px - BG.m.l) / BG.step)));
-  const r = Math.max(1, Math.min(11, Math.round((py - BG.m.t) / BG.row) + 1));
-  const t = teams.find(t => t.ranks[i] === r);
-  const bx = $('#bx'); bx.setAttribute('x1', BG.x(i)); bx.setAttribute('x2', BG.x(i));
-  showTip(bumpFig, `<b>${esc(t.name)}</b> · P${r} after ${esc(R[i])}<br>${t.cum[i]} pts, ${fmt(t.scores[i])} that weekend`, px, py);
-});
-bumpFig.addEventListener('pointerleave', () => { hideTip(bumpFig); const bx = $('#bx'); if (bx) { bx.setAttribute('x1', -9); bx.setAttribute('x2', -9); } });
-
-/* ── heat sheet ── */
-function heat(v) {
-  const p = Math.round(Math.min(Math.abs(v) / 80, 1) * 100);
-  return { bg: `color-mix(in oklab, ${v >= 0 ? 'var(--pos)' : 'var(--neg)'} ${p}%, var(--mid))`, inv: p > 55 };
-}
-{
-  let h = `<thead><tr><th class="nm">Team</th>${R.map((r, i) => `<th title="${esc(D.raceNames[i])}">${esc(r)}</th>`).join('')}<th>Total</th></tr></thead><tbody>`;
-  teams.forEach(t => {
-    h += `<tr><td class="nm">${esc(t.name)}</td>` + t.scores.map((v, i) => {
-      const c = heat(v);
-      return `<td class="c${c.inv ? ' inv' : ''}" style="background:${c.bg}" title="${esc(t.name)} · ${esc(D.raceNames[i])}: ${fmt(v)} (${esc(t.drivers[0])} ${fmt(t.ds[0][i])}, ${esc(t.drivers[1])} ${fmt(t.ds[1][i])})">${fmt(v)}</td>`;
-    }).join('') + `<td class="num" style="font-weight:700;padding:0 6px">${t.total}</td></tr>`;
-  });
-  h += `<tr class="avg"><td class="nm">League avg</td>` + D.avg.map((v, i) => { const c = heat(v); return `<td class="c${c.inv ? ' inv' : ''}" style="background:${c.bg}" title="${esc(D.raceNames[i])}: league average ${v}">${Math.round(v)}</td>`; }).join('') + '<td></td></tr></tbody>';
-  $('#heat').innerHTML = h;
-  $('#codes').innerHTML = '<b>Race codes:</b> ' + R.map((r, i) => `${esc(r)} ${esc(D.raceNames[i].replace(' Grand Prix', ''))}`).join(' · ');
-}
-
-/* ── consistency dot plot ── */
-const med = a => { const s = a.slice().sort((x, y) => x - y), k = s.length >> 1; return s.length % 2 ? s[k] : (s[k - 1] + s[k]) / 2; };
-let DG = null;
-function drawDots() {
-  const s = $('#dots'), W = s.clientWidth, H = s.clientHeight; if (!W) return;
-  const small = W < 520, m = { l: small ? 76 : 92, r: 14, t: 10, b: 30 };
-  const lo = -50, hi = 110, row = (H - m.t - m.b) / teams.length;
-  const x = v => m.l + (v - lo) / (hi - lo) * (W - m.l - m.r);
-  DG = { m, row };
-  let g = '';
-  [-40, 0, 40, 80].forEach(v => { g += `<line class="${v === 0 ? 'zero' : 'gl'}" x1="${x(v)}" x2="${x(v)}" y1="${m.t}" y2="${H - m.b}"/><text class="ax" x="${x(v)}" y="${H - 8}" text-anchor="middle">${fmt(v)}</text>`; });
-  teams.forEach((t, k) => {
-    const cy = m.t + row * (k + .5);
-    g += `<text class="lab on" x="${m.l - 10}" y="${cy + 4}" text-anchor="end">${esc(t.name)}</text>`;
-    t.scores.forEach(v => { g += `<circle r="4.5" cx="${x(v).toFixed(1)}" cy="${cy}" style="fill:var(--s1);opacity:.45"/>`; });
-    g += `<line x1="${x(med(t.scores))}" x2="${x(med(t.scores))}" y1="${cy - 9}" y2="${cy + 9}" style="stroke:var(--ink);stroke-width:3;stroke-linecap:round"/>`;
-  });
-  s.innerHTML = g;
-}
-const dotFig = $('#dotFig');
-dotFig.addEventListener('pointermove', e => {
-  if (!DG) return;
-  const [px, py] = local(e, dotFig);
-  const k = Math.floor((py - DG.m.t) / DG.row); const t = teams[k];
-  if (!t) return hideTip(dotFig);
-  const mn = Math.min(...t.scores), mx = Math.max(...t.scores);
-  showTip(dotFig, `<b>${esc(t.name)}</b><br>Median ${med(t.scores)} · range ${fmt(mn)} (${esc(R[t.scores.indexOf(mn)])}) to ${mx} (${esc(R[t.scores.indexOf(mx)])})`, px, py);
-});
-dotFig.addEventListener('pointerleave', () => hideTip(dotFig));
-
-/* ── drivers table ── */
-const drivers = teams.flatMap(t => t.drivers.map((d, j) => ({
-  d, owner: t.name, team: D.constructors[d] || '', pts: t.totals[j], s: t.ds[j],
-  best: Math.max(...t.ds[j]), bestAt: R[t.ds[j].indexOf(Math.max(...t.ds[j]))], dnf: t.stats[j].dnfDq
-})));
-const maxP = Math.max(...drivers.map(r => r.pts)), minP = Math.min(...drivers.map(r => r.pts));
-const barHTML = v => `<div class="bar" aria-hidden="true"><div>${v < 0 ? `<span class="n" style="width:${(v / minP * 100).toFixed(1)}%"></span>` : ''}</div><div>${v > 0 ? `<span class="p" style="width:${(v / maxP * 100).toFixed(1)}%"></span>` : ''}</div></div>`;
-let sortKey = 'pts';
-const COLS = [['d', 'Driver'], ['team', 'F1 team'], ['owner', 'Drafted by'], ['pts', 'Points'], ['bar', ''], ['best', 'Best weekend'], ['dnf', 'Lost to DNFs']];
-function drawTable() {
-  const rows = drivers.slice().sort((a, b) => sortKey === 'dnf' ? a.dnf - b.dnf : typeof a[sortKey] === 'string' ? a[sortKey].localeCompare(b[sortKey]) : b[sortKey] - a[sortKey]);
-  $('#dt').innerHTML = `<thead><tr>${COLS.map(([k, l]) => `<th class="${['pts', 'best', 'dnf'].includes(k) ? 'num' : ''}">${k === 'bar' ? '' : `<button type="button" data-k="${k}"${k === sortKey ? ' aria-sort="descending"' : ''}>${l}</button>`}</th>`).join('')}</tr></thead><tbody>` +
-    rows.map(r => `<tr><td><b>${esc(r.d)}</b></td><td>${esc(r.team)}</td><td>${esc(r.owner)}</td><td class="num"><b>${fmt(r.pts)}</b></td><td>${barHTML(r.pts)}</td><td class="num">${fmt(r.best)} · ${esc(r.bestAt)}</td><td class="num">${fmt(r.dnf)}</td></tr>`).join('') + '</tbody>';
-}
-$('#dt').addEventListener('click', e => { const b = e.target.closest('button[data-k]'); if (b) { sortKey = b.dataset.k; drawTable(); } });
-drawTable();
-
-/* ── team cards ── */
-const maxD = Math.max(...drivers.map(r => Math.abs(r.pts)));
-$('#teamCards').innerHTML = teams.map((t, i) => {
-  const gapTxt = i === 0 ? `${t.total - teams[1].total} ahead of ${esc(teams[1].name)}` : `${teams[i - 1].total - t.total} behind ${esc(teams[i - 1].name)}` + (teams[i + 1] ? ` · ${t.total - teams[i + 1].total} ahead of ${esc(teams[i + 1].name)}` : '');
-  const dr = t.drivers.map((d, j) => {
-    const v = t.totals[j], w = (Math.abs(v) / maxD * 100).toFixed(1);
-    return `<div class="dr"><span>${esc(d)}</span><div style="height:10px;background:var(--mid);border-radius:4px;overflow:hidden"><div style="width:${w}%;height:100%;background:${v < 0 ? 'var(--neg)' : 'var(--pos)'};border-radius:4px"></div></div><span class="num"><b>${fmt(v)}</b></span></div>`;
-  }).join('');
-  const l5 = t.scores.slice(-5).map((v, k) => { const c = heat(v); return `<div class="${c.inv ? 'inv' : ''}" style="background:${c.bg}"><small>${esc(R[N - 5 + k])}</small><b>${fmt(v)}</b></div>`; }).join('');
-  return `<article class="tc" id="${t.slug}"><header><h3>P${t.rank} ${esc(t.name)}</h3><span class="tot">${t.total}</span></header><div class="gap">${gapTxt}</div>${dr}<div class="l5" aria-label="Last five rounds">${l5}</div><p>${esc(t.summary)}</p></article>`;
-}).join('');
-
-drawChips();
-const roBump = new ResizeObserver(drawBump); roBump.observe($('#bump'));
-const roDots = new ResizeObserver(drawDots); roDots.observe($('#dots'));
 }
 </script>
 </body>
